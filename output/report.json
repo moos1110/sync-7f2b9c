@@ -1,23 +1,23 @@
 {
   "status": "ok",
-  "started_at": "2026-11-29T01:22:53Z",
-  "finished_at": "2026-11-29T01:23:39Z",
-  "duration_sec": 45.6,
+  "started_at": "2026-11-29T13:29:48Z",
+  "finished_at": "2026-11-29T13:30:43Z",
+  "duration_sec": 54.1,
   "sources_total": 8,
   "sources_ok": 8,
-  "fetched_nodes": 9396,
-  "parsed_nodes": 9396,
-  "deduped_nodes": 7324,
-  "duplicates_removed": 2072,
+  "fetched_nodes": 10440,
+  "parsed_nodes": 10440,
+  "deduped_nodes": 8335,
+  "duplicates_removed": 2105,
   "candidates": 300,
   "checked_nodes": 300,
-  "alive_nodes": 186,
+  "alive_nodes": 162,
   "kept_nodes": 100,
-  "avg_latency_ms": 290,
+  "avg_latency_ms": 316,
   "protocols": {
-    "ss": 51,
-    "vless": 18,
-    "vmess": 29,
+    "ss": 52,
+    "vless": 19,
+    "vmess": 27,
     "hysteria2": 2
   },
   "config_valid": true,
@@ -28,16 +28,16 @@
       "name": "barabama-merged-yaml",
       "ok": true,
       "skipped": false,
-      "bytes": 1047660,
-      "elapsed_ms": 134,
+      "bytes": 1407524,
+      "elapsed_ms": 103,
       "error": ""
     },
     {
       "name": "barabama-merged-uri",
       "ok": true,
       "skipped": false,
-      "bytes": 490099,
-      "elapsed_ms": 77,
+      "bytes": 658634,
+      "elapsed_ms": 69,
       "error": ""
     },
     {
@@ -52,16 +52,16 @@
       "name": "mahdibland-sub-merge",
       "ok": true,
       "skipped": false,
-      "bytes": 1102952,
-      "elapsed_ms": 82,
+      "bytes": 1100527,
+      "elapsed_ms": 86,
       "error": ""
     },
     {
       "name": "pawdroid-free-servers",
       "ok": true,
       "skipped": false,
-      "bytes": 4320,
-      "elapsed_ms": 8,
+      "bytes": 3620,
+      "elapsed_ms": 4,
       "error": ""
     },
     {
@@ -69,15 +69,15 @@
       "ok": true,
       "skipped": false,
       "bytes": 6112,
-      "elapsed_ms": 7,
+      "elapsed_ms": 43,
       "error": ""
     },
     {
       "name": "ermaozi-get-subscribe",
       "ok": true,
       "skipped": false,
-      "bytes": 177966,
-      "elapsed_ms": 52,
+      "bytes": 171722,
+      "elapsed_ms": 7,
       "error": ""
     },
     {
@@ -85,9 +85,9 @@
       "ok": true,
       "skipped": false,
       "bytes": 6708,
-      "elapsed_ms": 37,
+      "elapsed_ms": 3,
       "error": ""
     }
   ],
-  "proxies_hash": "0e61278634aff185"
+  "proxies_hash": "a7775db1f3800df8"
 }

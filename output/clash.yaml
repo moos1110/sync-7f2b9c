@@ -40,14 +40,6 @@ proxies:
   server: 82.38.31.210
   type: ss
   udp: true
-- name: ❓Other_17|97KB/s|A004-260618 [5876974a2e
-  cipher: chacha20-ietf-poly1305
-  password: QCXDxuDlTTMD7jtgHUjIoj
-  port: 8080
-  server: 193.29.139.212
-  sub_tag: A004-260618
-  type: ss
-  udp: true
 - name: ❓Other_1|635KB/s|A003-260618 [3965caa1cb
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
@@ -92,20 +84,6 @@ proxies:
     public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
     short-id: c39cc7310a
   network: tcp
-- name: ❓Other_58|257KB/s|M003-260806 [99995ebe0
-  type: vless
-  server: 62.210.91.10
-  port: 23576
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: fuck.rkn
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: '01'
-  network: tcp
 - name: ❓Other_5|445KB/s|C002-260622 [e4a9150c55
   alterId: 0
   cipher: auto
@@ -127,48 +105,6 @@ proxies:
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   udp: true
   sni: mother-earth.fyi
-- name: 🇧🇪BE_3|3.8MB/s|M003-260806 [1b51918ff252
-  cipher: chacha20-ietf-poly1305
-  password: c40d60d1c847e63098058c7524680f349c9042f932d8e79c
-  plugin: v2ray-plugin
-  plugin-opts:
-    host: belgium.astroapps.io
-    mode: websocket
-    path: /7a0f74508333399db96164d7
-    tls: true
-  port: 443
-  server: belgium.astroapps.io
-  sub_tag: M003-260806
-  type: ss
-  udp: true
-- name: 🇧🇬BG_5|2.5MB/s|A004-260618 [f299fa145e10
-  type: vless
-  server: 195.123.226.21
-  port: 443
-  uuid: 6589c320-db68-43cd-a273-b46299bab355
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: gateway.icloud.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: rabtI-ymNXBUvYYRwAw8DiR-1pdP7U0WPIaCBHEkgzo
-    short-id: 77bb0d07bddbc832
-  network: tcp
-- name: 🇧🇾BY_4|569KB/s|B007-260618 [3c4f61613ed7
-  encryption: none
-  network: xhttp
-  port: 8080
-  server: 185.66.68.201
-  sub_tag: B007-260618
-  type: vless
-  udp: true
-  uuid: 669b15b9-a618-47a6-ab0b-6210767ba6fd
-  xhttp-opts:
-    mode: auto
-    path: /
-  xudp: true
-  packet-encoding: xudp
 - name: 🇨🇦CA_2|66KB/s|M002-260618 [633645a129c2]
   alterId: 0
   cipher: auto
@@ -183,6 +119,35 @@ proxies:
   xudp: true
   network: tcp
   packet-encoding: xudp
+- name: 🇨🇦CA_34|1.5MB/s|C002-260622 [b288713e49d
+  alterId: 0
+  cipher: auto
+  network: tcp
+  port: 18000
+  server: 134.195.196.211
+  skip-cert-verify: false
+  sub_tag: C002-260622
+  tls: false
+  type: vmess
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  xudp: true
+  packet-encoding: xudp
+- name: 🇨🇦CA_5|489KB/s|M002-260618 [96a7a771fc9c
+  alterId: 0
+  cipher: auto
+  network: tcp
+  port: 18000
+  server: 134.195.196.211
+  skip-cert-verify: false
+  sub_tag: M002-260618
+  tls: false
+  type: vmess
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  xudp: true
+  packet-encoding: xudp
+  servername: '@proxyvpn11'
 - name: 🇨🇭CH_1|1.3MB/s|M003-260806 [7d69770a2148
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -199,16 +164,6 @@ proxies:
   sub_tag: M003-260806
   type: ss
   udp: true
-- name: 🇨🇭CH_8|4.0MB/s|R002-260618 [78895aafc4f1
-  type: hysteria2
-  server: 152.67.75.161
-  port: 443
-  password: 3a702d4d1de4949005d8431220e040fb
-  udp: true
-  sni: www.bing.com
-  skip-cert-verify: true
-  obfs: salamander
-  obfs-password: c13f29db6a638ad2b211b9ce2669ef27
 - name: 🇨🇿CZ_2|249KB/s|A004-260618 [ce913e106f05
   type: vless
   server: 195.123.245.241
@@ -308,13 +263,6 @@ proxies:
     path: /proxyip
     headers:
       Host: freeceshi6.frii.site
-- name: 🇬🇧GB_1|277KB/s [a1915d230d8e]
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-  port: 8080
-  server: 146.70.61.37
-  type: ss
-  udp: true
 - name: 🇬🇧GB_21|852KB/s|M003-260806 [82eac4fd4be
   type: vless
   server: 136.176.68.34
@@ -342,22 +290,6 @@ proxies:
   password: 14fFPrbezE3HDZzsMOr6
   port: 8080
   server: 146.70.46.199
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- name: 🇬🇧GB_28|7.8MB/s|A004-260618 [65ca694663d
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-  port: 8080
-  server: 98.98.207.163
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- name: 🇬🇧GB_2|3.5MB/s|A004-260618 [8950c53841f6
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-  port: 8080
-  server: 146.70.46.214
   sub_tag: A004-260618
   type: ss
   udp: true
@@ -392,36 +324,30 @@ proxies:
   xudp: true
   packet-encoding: xudp
   servername: xmfhlpy.com
-- name: 🇮🇪IE_8|4.4MB/s|B007-260618 [b479ed40f709
-  alpn:
-  - ''
-  alterId: 0
-  cipher: auto
-  http-opts:
-    headers:
-      Host:
-      - tms.dingtalk.com
-    path:
-    - /
-  network: http
-  port: 59236
-  server: 54.229.151.97
-  skip-cert-verify: false
-  sub_tag: B007-260618
-  tls: false
-  type: vmess
+- name: 🇭🇰HK_2|265KB/s|A004-260618 [bd5d86b7f02e
+  type: hysteria2
+  server: 202.146.222.174
+  port: 443
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   udp: true
-  uuid: 2387bfbc-10a6-4bd7-dc55-7cba954ce6e8
-  xudp: true
-  packet-encoding: xudp
-- name: 🇮🇹IT_16|2.2MB/s|A004-260618 [919c4fd7c92
-  cipher: aes-256-cfb
-  password: p5wSkb2uM3pKSS3j
-  port: 9074
-  server: 91.201.65.122
-  sub_tag: A004-260618
-  type: ss
+  sni: https://t.me/wangcai2🇨🇳
+  skip-cert-verify: true
+- name: 🇭🇰HK_31|672KB/s|A004-260618 [ca26d4e5a3c
+  type: hysteria2
+  server: 202.146.222.29
+  port: 443
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   udp: true
+  sni: https://t.me/wangcai2рҹүёрҹүі
+  skip-cert-verify: true
+- name: 🇭🇰HK_43|657KB/s|A004-260618 [51559cae1fd
+  type: hysteria2
+  server: 202.146.222.29
+  port: 443
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https%3a%2f%2ft.me%2fwangcai2%d1%80%d2%b9%d2%af%d1%80%d2%b9%d2%af
+  skip-cert-verify: true
 - type: ss
   name: '🇮🇹_IT_意大利_IPV4 #2'
   server: 202.50.253.36
@@ -440,6 +366,20 @@ proxies:
   tls: false
   skip-cert-verify: false
   udp: true
+- name: 🇯🇵JP_11|588KB/s|M003-260806 [6d9b68ca25c
+  type: vless
+  server: 158.101.151.157
+  port: 443
+  uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.microsoft.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
+    short-id: 684c7531e599dec0
+  network: tcp
 - name: 🇯🇵JP_12|712KB/s|A001-260618 [f5ed8a5644b
   cipher: aes-128-gcm
   password: shadowsocks
@@ -448,13 +388,14 @@ proxies:
   sub_tag: A001-260618
   type: ss
   udp: true
-- name: 🇳🇱NL_112|7.7MB/s [7c18ef256e3c]
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 82.38.31.183
-  type: ss
+- name: 🇯🇵JP_23|329KB/s|A004-260618 [87746b95041
+  type: hysteria2
+  server: 8.211.175.236
+  port: 8443
+  password: u63SxILNwtrQZ7Y1ZrFaZfsA
   udp: true
+  sni: bing.com
+  skip-cert-verify: true
 - name: 🇳🇱NL_129|166KB/s|B007-260618 [58dc40141f
   cipher: chacha20-ietf-poly1305
   password: ijoUwfdnkz7mX4pWdkSpmEixTZCt2TRm1JDr4BSaBAWkLxYGoXBHXadFKY5D5ZfoVTwqsx46jCmEUDnQUizJDYrM7B5anhnu
@@ -485,13 +426,6 @@ proxies:
   sub_tag: A004-260618
   type: ss
   udp: true
-- name: 🇳🇱NL_147|6.7MB/s|M003-260806 [900f7c486b
-  type: hysteria2
-  server: 94.183.164.119
-  port: 24403
-  password: 549766c3-fa5f-471e-8031-ffc1f8d5064f
-  udp: true
-  sni: docs.blog-forme.ru
 - name: 🇳🇱NL_15|96KB/s|A004-260618 [1f63e37341ce
   cipher: chacha20-ietf-poly1305
   password: oZIoA69Q8yhcQV8ka3Pa3A
@@ -507,37 +441,6 @@ proxies:
   server: 82.38.31.208
   type: ss
   udp: true
-- name: 🇳🇱NL_170|1.8MB/s|M003-260806 [f488329df4
-  type: vless
-  server: 196.245.153.156
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  udp: true
-  tls: true
-  servername: f0d7aft.nl17.h1clayd.click
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: kkCGiCQCKnkozJR1KKCRNtmdBECmThCgI9VSv7iDcWI
-    short-id: 8956c57cb4c4f8d2
-  network: tcp
-- name: 🇳🇱NL_184|212KB/s|M003-260806 [1fb265b9ab
-  client-fingerprint: chrome
-  network: ws
-  port: 443
-  server: fr-free.fastestrelay.com
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: 364D2D52-E61E-4E52-80EC-2BC6BDF15349
-  ws-opts:
-    headers:
-      Host: fr-free.fastestrelay.com
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/56.0.2924.87 Safari/537.36
-    path: /700gvl
-  xudp: true
-  packet-encoding: xudp
-  servername: fr-free.fastestrelay.com
 - name: 🇳🇱NL_20|288KB/s|M003-260806 [eff7e4d298f
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -546,28 +449,12 @@ proxies:
   sub_tag: M003-260806
   type: ss
   udp: true
-- name: 🇳🇱NL_22|8.0MB/s|A004-260618 [bf68da5d936
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 82.38.31.185
-  sub_tag: A004-260618
-  type: ss
-  udp: true
 - name: 🇳🇱NL_25|602KB/s|M001-260618 [f241e5428cf
   cipher: chacha20-ietf-poly1305
   password: oZIoA69Q8yhcQV8ka3Pa3A
   port: 8080
   server: 82.38.31.61
   sub_tag: M001-260618
-  type: ss
-  udp: true
-- name: 🇳🇱NL_32|399KB/s|A003-260618 [041f865582a
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 82.38.31.176
-  sub_tag: A003-260618
   type: ss
   udp: true
 - name: 🇳🇱NL_34|7.8MB/s|A004-260618 [55142f6dc81
@@ -616,14 +503,6 @@ proxies:
     public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
     short-id: '01'
   network: tcp
-- name: 🇳🇱NL_51|236KB/s|A004-260618 [35fe4571369
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 82.38.31.187
-  sub_tag: A004-260618
-  type: ss
-  udp: true
 - name: 🇳🇱NL_54|7.6MB/s|C002-260622 [bd938769ebf
   cipher: chacha20-ietf-poly1305
   password: oZIoA69Q8yhcQV8ka3Pa3A
@@ -675,40 +554,123 @@ proxies:
     public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
     short-id: '01'
   network: tcp
-- alpn:
-  - http/1.1
-  client-fingerprint: android
-  name: '🇺🇸 美国 | USA #17'
-  network: xhttp
-  port: 443
-  server: eeeeeeee.oooo-2.ccwu.cc
-  servername: eeeeeeee.oooo-2.ccwu.cc
-  tls: true
-  type: vless
+- name: 🇸🇬SG_25|1.0MB/s|M003-260806 [b3144180529
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 149.88.106.74
+  sub_tag: M003-260806
+  type: ss
   udp: true
-  uuid: ec7b8366-7003-4363-802a-9a08494ffc40
-  xhttp-opts:
-    host: eeeeeeee.oooo-2.ccwu.cc
-    mode: auto
-    path: /EvWssEcPbZoQUZQQrOeEycl
-- alterId: 0
+- name: 🇸🇬SG_26|956KB/s|M003-260806 [c4d844facb7
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 149.88.107.47
+  sub_tag: M003-260806
+  type: ss
+  udp: true
+- name: 🇸🇬SG_5|288KB/s|C002-260622 [9a70c08dc293
+  alterId: 0
   cipher: auto
-  http-opts:
-    headers:
-      Host:
-      - down-cdn.dingtalk.com
-    method: GET
-    path:
-    - /x
-  name: '🇺🇸 美国 | USA #19'
-  network: http
-  port: 23567
-  server: 172.245.106.236
-  skip-cert-verify: true
+  network: raw
+  port: 18000
+  server: 149.88.23.207
+  skip-cert-verify: false
+  sub_tag: C002-260622
   tls: false
   type: vmess
   udp: true
-  uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  xudp: true
+  packet-encoding: xudp
+- name: 🇸🇬SG_8|850KB/s|A004-260618 [db1c7476712a
+  alterId: 0
+  cipher: auto
+  network: tcp
+  port: 18000
+  server: 149.88.23.207
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: false
+  type: vmess
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  xudp: true
+  packet-encoding: xudp
+  servername: --v2raynplus--v2raynplus--v2raynplus--
+- name: 🇹🇼TW_15|520KB/s|A004-260618 [648b71d7dc8
+  type: hysteria2
+  server: 103.115.109.49
+  port: 443
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https%3a%2f%2ft.me%2fwangcai2
+  skip-cert-verify: true
+- name: 🇹🇼TW_17|558KB/s|A004-260618 [2bba6a9fa1c
+  type: hysteria2
+  server: 103.115.109.49
+  port: 443
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https://t.me/wangcai2🇨🇳
+  skip-cert-verify: true
+- name: 🇹🇼TW_19|568KB/s|M003-260806 [b1a9719c06d
+  type: hysteria2
+  server: 103.115.109.49
+  port: 443
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https%3A
+  skip-cert-verify: true
+- name: 🇹🇼TW_26|561KB/s|A004-260618 [7a11525aaa2
+  type: hysteria2
+  server: 103.115.109.49
+  port: 443
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https://t.me/wangcai2
+  skip-cert-verify: true
+- name: 🇹🇼TW_27|524KB/s|C002-260622 [e30b5c30cec
+  type: hysteria2
+  server: 103.115.109.49
+  port: 443
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: https://t.me/WangCai2
+  skip-cert-verify: true
+- name: 🇹🇼TW_2|91KB/s|A004-260618 [ae6063e8a798]
+  type: hysteria2
+  server: vpn-tw-002.fastervpn.world
+  port: 443
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: t.me
+  skip-cert-verify: true
+- name: 🇹🇼TW_34|575KB/s|A004-260618 [072f5d227fc
+  type: hysteria2
+  server: 103.115.109.49
+  port: 443
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  udp: true
+  sni: 'https:'
+  skip-cert-verify: true
+- name: '🇺🇸 机场推荐:dafei.de 美国 89_IPV4 #2'
+  type: vmess
+  server: 188.114.99.137
+  port: 443
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: guanwang.awsno.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /hls/cctv5phd.m3u8
+    headers:
+      Host: guanwang.awsno.com
 - name: 🇺🇸US_104|319KB/s|K001-260618 [52f0e9977e
   alterId: 0
   cipher: auto
@@ -838,6 +800,21 @@ proxies:
   uuid: ae908ff5-f749-402c-af25-e6e9aef4d6bb
   xudp: true
   packet-encoding: xudp
+- name: 🇺🇸US_266|106KB/s|M003-260806 [056671ed14
+  alterId: 0
+  cipher: auto
+  network: tcp
+  port: 18000
+  server: 169.197.142.22
+  skip-cert-verify: false
+  sub_tag: M003-260806
+  tls: false
+  type: vmess
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  xudp: true
+  packet-encoding: xudp
+  servername: v2ray1.dozapp.xyz
 - name: 🇺🇸US_318|1.8MB/s|M003-260806 [f6d8f9688b
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -1098,20 +1075,6 @@ proxies:
     path: /usserver
     headers:
       Host: zoom.us
-- name: 🇺🇸US_87|166KB/s|C002-260622 [0a30e7482ca
-  alterId: 0
-  cipher: aes-128-gcm
-  network: tcp
-  port: 18000
-  server: 67.220.85.46
-  skip-cert-verify: false
-  sub_tag: C002-260622
-  tls: false
-  type: vmess
-  udp: true
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  xudp: true
-  packet-encoding: xudp
 - name: '🇺🇸_US_美国_IPV4 #2'
   type: vmess
   server: 104.18.42.163
@@ -1128,7 +1091,7 @@ proxies:
     path: /hls/cctv5phd.m3u8
     headers:
       Host: guanwang.awsno.com
-- name: 🏁RELAY-172.67.190.164-1051
+- name: 🏁RELAY-172.67.190.164-1062
   type: vmess
   server: 172.67.190.164
   port: 443
@@ -1144,6 +1107,15 @@ proxies:
     path: /hls/cctv5phd.m3u8
     headers:
       Host: guanwang.awsno.com
+- name: 📲12@oneclickvpnkeys
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  port: 13337
+  server: 128.254.186.82
+  skip-cert-verify: true
+  sni: 127.0.0.1
+  tls: false
+  type: hysteria2
+  udp: true
 proxy-groups:
 - name: 🚀 节点选择
   type: select
@@ -1152,21 +1124,17 @@ proxy-groups:
   - 🔯 故障转移
   - 'JP日本(mibei77.com 米贝节点分享) #67'
   - ❓Other_11|509KB/s [70324133c301]
-  - ❓Other_17|97KB/s|A004-260618 [5876974a2e
   - ❓Other_1|635KB/s|A003-260618 [3965caa1cb
   - ❓Other_24|214KB/s|M003-260806 [806a2a37c
   - ❓Other_31|416KB/s|A004-260618 [1b47eab7c
   - ❓Other_35|230KB/s|A004-260618 [327e0118d
-  - ❓Other_58|257KB/s|M003-260806 [99995ebe0
   - ❓Other_5|445KB/s|C002-260622 [e4a9150c55
   - '阿拉伯(mibei77.com 米贝节点分享) #3'
-  - 🇧🇪BE_3|3.8MB/s|M003-260806 [1b51918ff252
-  - 🇧🇬BG_5|2.5MB/s|A004-260618 [f299fa145e10
-  - 🇧🇾BY_4|569KB/s|B007-260618 [3c4f61613ed7
   - 🇨🇦CA_2|66KB/s|M002-260618 [633645a129c2]
+  - 🇨🇦CA_34|1.5MB/s|C002-260622 [b288713e49d
+  - 🇨🇦CA_5|489KB/s|M002-260618 [96a7a771fc9c
   - 🇨🇭CH_1|1.3MB/s|M003-260806 [7d69770a2148
   - 🇨🇭CH_7|331KB/s|M003-260806 [72338324c8cc
-  - 🇨🇭CH_8|4.0MB/s|R002-260618 [78895aafc4f1
   - 🇨🇿CZ_2|249KB/s|A004-260618 [ce913e106f05
   - 🇩🇪DE_12|421KB/s|C001-260618 [ac8ffe36f9e
   - 🇩🇪DE_22|5.5MB/s|A004-260618 [098423c9aa9
@@ -1175,46 +1143,49 @@ proxy-groups:
   - 🇫🇷FR_137|3.1MB/s|K001-260618 [1c272896dc
   - 🇫🇷FR_38|4.4MB/s|M003-260806 [6a4af708c88
   - 🇫🇷FR_394|1.0MB/s|M003-260806 [6c5ce9b6d6
-  - 🇬🇧GB_1|277KB/s [a1915d230d8e]
   - 🇬🇧GB_21|852KB/s|M003-260806 [82eac4fd4be
   - 🇬🇧GB_26|1.3MB/s|B007-260618 [d929da19c78
   - 🇬🇧GB_27|3.5MB/s|A004-260618 [b565fc18d33
-  - 🇬🇧GB_28|7.8MB/s|A004-260618 [65ca694663d
-  - 🇬🇧GB_2|3.5MB/s|A004-260618 [8950c53841f6
   - 🇬🇧GB_2|829KB/s|A004-260618 [2d0f3ff6fe86
   - 🇬🇧GB_5|3.5MB/s|M003-260806 [a5dda399995d
   - 🇬🇧GB_9|992KB/s|B007-260618 [2d029e8c2752
-  - 🇮🇪IE_8|4.4MB/s|B007-260618 [b479ed40f709
-  - 🇮🇹IT_16|2.2MB/s|A004-260618 [919c4fd7c92
+  - 🇭🇰HK_2|265KB/s|A004-260618 [bd5d86b7f02e
+  - 🇭🇰HK_31|672KB/s|A004-260618 [ca26d4e5a3c
+  - 🇭🇰HK_43|657KB/s|A004-260618 [51559cae1fd
   - '🇮🇹_IT_意大利_IPV4 #2'
   - '🇮🇹_IT_意大利_IPV4 #3'
+  - 🇯🇵JP_11|588KB/s|M003-260806 [6d9b68ca25c
   - 🇯🇵JP_12|712KB/s|A001-260618 [f5ed8a5644b
-  - 🇳🇱NL_112|7.7MB/s [7c18ef256e3c]
+  - 🇯🇵JP_23|329KB/s|A004-260618 [87746b95041
   - 🇳🇱NL_129|166KB/s|B007-260618 [58dc40141f
   - 🇳🇱NL_12|3.3MB/s|B007-260618 [0ed6b1ed587
   - 🇳🇱NL_137|4.8MB/s|A004-260618 [5d74d658f7
-  - 🇳🇱NL_147|6.7MB/s|M003-260806 [900f7c486b
   - 🇳🇱NL_15|96KB/s|A004-260618 [1f63e37341ce
   - 🇳🇱NL_16|408KB/s [cc7a5983913f]
-  - 🇳🇱NL_170|1.8MB/s|M003-260806 [f488329df4
-  - 🇳🇱NL_184|212KB/s|M003-260806 [1fb265b9ab
   - 🇳🇱NL_20|288KB/s|M003-260806 [eff7e4d298f
-  - 🇳🇱NL_22|8.0MB/s|A004-260618 [bf68da5d936
   - 🇳🇱NL_25|602KB/s|M001-260618 [f241e5428cf
-  - 🇳🇱NL_32|399KB/s|A003-260618 [041f865582a
   - 🇳🇱NL_34|7.8MB/s|A004-260618 [55142f6dc81
   - 🇳🇱NL_3|3.3MB/s|B007-260618 [07c23c58b49f
   - 🇳🇱NL_42|286KB/s|A003-260618 [fee053c08ec
   - 🇳🇱NL_49|6.9MB/s|A003-260618 [cb6ae96da10
   - 🇳🇱NL_4|296KB/s|B007-260618 [9e53f3300a02
-  - 🇳🇱NL_51|236KB/s|A004-260618 [35fe4571369
   - 🇳🇱NL_54|7.6MB/s|C002-260622 [bd938769ebf
   - 🇳🇱NL_59|1.7MB/s|A003-260618 [78703b0f389
   - 🇳🇱NL_61|810KB/s [f792f247b209]
   - 🇳🇱NL_75|4.9MB/s|M003-260806 [a4da3fdaae1
   - 🇳🇱NL_94|2.0MB/s|C002-260622 [9b2fddb4cc7
-  - '🇺🇸 美国 | USA #17'
-  - '🇺🇸 美国 | USA #19'
+  - 🇸🇬SG_25|1.0MB/s|M003-260806 [b3144180529
+  - 🇸🇬SG_26|956KB/s|M003-260806 [c4d844facb7
+  - 🇸🇬SG_5|288KB/s|C002-260622 [9a70c08dc293
+  - 🇸🇬SG_8|850KB/s|A004-260618 [db1c7476712a
+  - 🇹🇼TW_15|520KB/s|A004-260618 [648b71d7dc8
+  - 🇹🇼TW_17|558KB/s|A004-260618 [2bba6a9fa1c
+  - 🇹🇼TW_19|568KB/s|M003-260806 [b1a9719c06d
+  - 🇹🇼TW_26|561KB/s|A004-260618 [7a11525aaa2
+  - 🇹🇼TW_27|524KB/s|C002-260622 [e30b5c30cec
+  - 🇹🇼TW_2|91KB/s|A004-260618 [ae6063e8a798]
+  - 🇹🇼TW_34|575KB/s|A004-260618 [072f5d227fc
+  - '🇺🇸 机场推荐:dafei.de 美国 89_IPV4 #2'
   - 🇺🇸US_104|319KB/s|K001-260618 [52f0e9977e
   - 🇺🇸US_105|1.1MB/s|K001-260618 [238480393f
   - 🇺🇸US_10|68KB/s|A004-260618 [1b7912caedd7
@@ -1225,6 +1196,7 @@ proxy-groups:
   - 🇺🇸US_214|1.8MB/s|A004-260618 [bd1e79add0
   - 🇺🇸US_22|1.5MB/s|M003-260806 [977f13b2be7
   - 🇺🇸US_24|1.6MB/s|A004-260618 [a8fffcc5f4b
+  - 🇺🇸US_266|106KB/s|M003-260806 [056671ed14
   - 🇺🇸US_318|1.8MB/s|M003-260806 [f6d8f9688b
   - 🇺🇸US_334|1.1MB/s|B007-260618 [66ac274432
   - 🇺🇸US_337|1.1MB/s|K001-260618 [43f854a0d4
@@ -1247,9 +1219,9 @@ proxy-groups:
   - 🇺🇸US_633|1.3MB/s [44410bbbcb07]
   - 🇺🇸US_640|868KB/s|A004-260618 [19fe6b7745
   - 🇺🇸US_75|625KB/s|A004-260618 [1f72b334a6b
-  - 🇺🇸US_87|166KB/s|C002-260622 [0a30e7482ca
   - '🇺🇸_US_美国_IPV4 #2'
-  - 🏁RELAY-172.67.190.164-1051
+  - 🏁RELAY-172.67.190.164-1062
+  - 📲12@oneclickvpnkeys
   - DIRECT
 - name: ♻️ 自动选择
   type: url-test
@@ -1260,21 +1232,17 @@ proxy-groups:
   proxies: &id001
   - 'JP日本(mibei77.com 米贝节点分享) #67'
   - ❓Other_11|509KB/s [70324133c301]
-  - ❓Other_17|97KB/s|A004-260618 [5876974a2e
   - ❓Other_1|635KB/s|A003-260618 [3965caa1cb
   - ❓Other_24|214KB/s|M003-260806 [806a2a37c
   - ❓Other_31|416KB/s|A004-260618 [1b47eab7c
   - ❓Other_35|230KB/s|A004-260618 [327e0118d
-  - ❓Other_58|257KB/s|M003-260806 [99995ebe0
   - ❓Other_5|445KB/s|C002-260622 [e4a9150c55
   - '阿拉伯(mibei77.com 米贝节点分享) #3'
-  - 🇧🇪BE_3|3.8MB/s|M003-260806 [1b51918ff252
-  - 🇧🇬BG_5|2.5MB/s|A004-260618 [f299fa145e10
-  - 🇧🇾BY_4|569KB/s|B007-260618 [3c4f61613ed7
   - 🇨🇦CA_2|66KB/s|M002-260618 [633645a129c2]
+  - 🇨🇦CA_34|1.5MB/s|C002-260622 [b288713e49d
+  - 🇨🇦CA_5|489KB/s|M002-260618 [96a7a771fc9c
   - 🇨🇭CH_1|1.3MB/s|M003-260806 [7d69770a2148
   - 🇨🇭CH_7|331KB/s|M003-260806 [72338324c8cc
-  - 🇨🇭CH_8|4.0MB/s|R002-260618 [78895aafc4f1
   - 🇨🇿CZ_2|249KB/s|A004-260618 [ce913e106f05
   - 🇩🇪DE_12|421KB/s|C001-260618 [ac8ffe36f9e
   - 🇩🇪DE_22|5.5MB/s|A004-260618 [098423c9aa9
@@ -1283,46 +1251,49 @@ proxy-groups:
   - 🇫🇷FR_137|3.1MB/s|K001-260618 [1c272896dc
   - 🇫🇷FR_38|4.4MB/s|M003-260806 [6a4af708c88
   - 🇫🇷FR_394|1.0MB/s|M003-260806 [6c5ce9b6d6
-  - 🇬🇧GB_1|277KB/s [a1915d230d8e]
   - 🇬🇧GB_21|852KB/s|M003-260806 [82eac4fd4be
   - 🇬🇧GB_26|1.3MB/s|B007-260618 [d929da19c78
   - 🇬🇧GB_27|3.5MB/s|A004-260618 [b565fc18d33
-  - 🇬🇧GB_28|7.8MB/s|A004-260618 [65ca694663d
-  - 🇬🇧GB_2|3.5MB/s|A004-260618 [8950c53841f6
   - 🇬🇧GB_2|829KB/s|A004-260618 [2d0f3ff6fe86
   - 🇬🇧GB_5|3.5MB/s|M003-260806 [a5dda399995d
   - 🇬🇧GB_9|992KB/s|B007-260618 [2d029e8c2752
-  - 🇮🇪IE_8|4.4MB/s|B007-260618 [b479ed40f709
-  - 🇮🇹IT_16|2.2MB/s|A004-260618 [919c4fd7c92
+  - 🇭🇰HK_2|265KB/s|A004-260618 [bd5d86b7f02e
+  - 🇭🇰HK_31|672KB/s|A004-260618 [ca26d4e5a3c
+  - 🇭🇰HK_43|657KB/s|A004-260618 [51559cae1fd
   - '🇮🇹_IT_意大利_IPV4 #2'
   - '🇮🇹_IT_意大利_IPV4 #3'
+  - 🇯🇵JP_11|588KB/s|M003-260806 [6d9b68ca25c
   - 🇯🇵JP_12|712KB/s|A001-260618 [f5ed8a5644b
-  - 🇳🇱NL_112|7.7MB/s [7c18ef256e3c]
+  - 🇯🇵JP_23|329KB/s|A004-260618 [87746b95041
   - 🇳🇱NL_129|166KB/s|B007-260618 [58dc40141f
   - 🇳🇱NL_12|3.3MB/s|B007-260618 [0ed6b1ed587
   - 🇳🇱NL_137|4.8MB/s|A004-260618 [5d74d658f7
-  - 🇳🇱NL_147|6.7MB/s|M003-260806 [900f7c486b
   - 🇳🇱NL_15|96KB/s|A004-260618 [1f63e37341ce
   - 🇳🇱NL_16|408KB/s [cc7a5983913f]
-  - 🇳🇱NL_170|1.8MB/s|M003-260806 [f488329df4
-  - 🇳🇱NL_184|212KB/s|M003-260806 [1fb265b9ab
   - 🇳🇱NL_20|288KB/s|M003-260806 [eff7e4d298f
-  - 🇳🇱NL_22|8.0MB/s|A004-260618 [bf68da5d936
   - 🇳🇱NL_25|602KB/s|M001-260618 [f241e5428cf
-  - 🇳🇱NL_32|399KB/s|A003-260618 [041f865582a
   - 🇳🇱NL_34|7.8MB/s|A004-260618 [55142f6dc81
   - 🇳🇱NL_3|3.3MB/s|B007-260618 [07c23c58b49f
   - 🇳🇱NL_42|286KB/s|A003-260618 [fee053c08ec
   - 🇳🇱NL_49|6.9MB/s|A003-260618 [cb6ae96da10
   - 🇳🇱NL_4|296KB/s|B007-260618 [9e53f3300a02
-  - 🇳🇱NL_51|236KB/s|A004-260618 [35fe4571369
   - 🇳🇱NL_54|7.6MB/s|C002-260622 [bd938769ebf
   - 🇳🇱NL_59|1.7MB/s|A003-260618 [78703b0f389
   - 🇳🇱NL_61|810KB/s [f792f247b209]
   - 🇳🇱NL_75|4.9MB/s|M003-260806 [a4da3fdaae1
   - 🇳🇱NL_94|2.0MB/s|C002-260622 [9b2fddb4cc7
-  - '🇺🇸 美国 | USA #17'
-  - '🇺🇸 美国 | USA #19'
+  - 🇸🇬SG_25|1.0MB/s|M003-260806 [b3144180529
+  - 🇸🇬SG_26|956KB/s|M003-260806 [c4d844facb7
+  - 🇸🇬SG_5|288KB/s|C002-260622 [9a70c08dc293
+  - 🇸🇬SG_8|850KB/s|A004-260618 [db1c7476712a
+  - 🇹🇼TW_15|520KB/s|A004-260618 [648b71d7dc8
+  - 🇹🇼TW_17|558KB/s|A004-260618 [2bba6a9fa1c
+  - 🇹🇼TW_19|568KB/s|M003-260806 [b1a9719c06d
+  - 🇹🇼TW_26|561KB/s|A004-260618 [7a11525aaa2
+  - 🇹🇼TW_27|524KB/s|C002-260622 [e30b5c30cec
+  - 🇹🇼TW_2|91KB/s|A004-260618 [ae6063e8a798]
+  - 🇹🇼TW_34|575KB/s|A004-260618 [072f5d227fc
+  - '🇺🇸 机场推荐:dafei.de 美国 89_IPV4 #2'
   - 🇺🇸US_104|319KB/s|K001-260618 [52f0e9977e
   - 🇺🇸US_105|1.1MB/s|K001-260618 [238480393f
   - 🇺🇸US_10|68KB/s|A004-260618 [1b7912caedd7
@@ -1333,6 +1304,7 @@ proxy-groups:
   - 🇺🇸US_214|1.8MB/s|A004-260618 [bd1e79add0
   - 🇺🇸US_22|1.5MB/s|M003-260806 [977f13b2be7
   - 🇺🇸US_24|1.6MB/s|A004-260618 [a8fffcc5f4b
+  - 🇺🇸US_266|106KB/s|M003-260806 [056671ed14
   - 🇺🇸US_318|1.8MB/s|M003-260806 [f6d8f9688b
   - 🇺🇸US_334|1.1MB/s|B007-260618 [66ac274432
   - 🇺🇸US_337|1.1MB/s|K001-260618 [43f854a0d4
@@ -1355,9 +1327,9 @@ proxy-groups:
   - 🇺🇸US_633|1.3MB/s [44410bbbcb07]
   - 🇺🇸US_640|868KB/s|A004-260618 [19fe6b7745
   - 🇺🇸US_75|625KB/s|A004-260618 [1f72b334a6b
-  - 🇺🇸US_87|166KB/s|C002-260622 [0a30e7482ca
   - '🇺🇸_US_美国_IPV4 #2'
-  - 🏁RELAY-172.67.190.164-1051
+  - 🏁RELAY-172.67.190.164-1062
+  - 📲12@oneclickvpnkeys
 - name: 🔯 故障转移
   type: fallback
   url: https://www.gstatic.com/generate_204

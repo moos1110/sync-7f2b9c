@@ -1,5 +1,18 @@
 # 由 auto-free-proxy-pool 自动生成，请勿手工修改
 proxies:
+- type: vless
+  server: 8.210.92.38
+  port: 443
+  udp: true
+  uuid: 4fc9dc3d-0d57-49e7-9bc0-e323165241bf
+  tls: true
+  servername: www.ebay.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: vhu6gifBQ8-hRzW1gqKFkEXDlQbf6Ex8kKj1FcxhmzA
+    short-id: d78318845237d9a9
+  flow: xtls-rprx-vision
+  name: 8元老牌专线机场：cczzuu.top_3
 - name: '@DeltaKroneckerGithub_3021_IPV4 #2'
   type: vmess
   server: 172.64.145.93
@@ -25,7 +38,7 @@ proxies:
   udp: true
 - alpn:
   - h3
-  name: '@OutlineReleasedKey #3'
+  name: '@OutlineReleasedKey #2'
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   port: 13337
   server: 128.254.186.190
@@ -42,17 +55,37 @@ proxies:
   tls: false
   type: hysteria2
   udp: true
-- name: 'TW台湾(mibei77.com 米贝节点分享) #5'
-  type: vless
-  server: 212.115.55.88
-  port: 8443
-  uuid: ccfeb51c-4d82-498c-a35a-d5681e2e17ef
+- type: vless
+  name: 'DE德国(mibei77.com 米贝节点分享) #2'
+  server: 153.56.230.6
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   udp: true
   tls: true
-  servername: lesnoy-cherdak.duckdns.org
+  servername: 0592efg.us8.h1clayd.click
+  sni: 0592efg.us8.h1clayd.click
+  skip-cert-verify: false
+  client-fingerprint: edge
+  reality-opts:
+    public-key: cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk
+    short-id: bd8f712209a9c283
   network: grpc
   grpc-opts:
-    grpc-service-name: vless-grpc-reality
+    grpc-service-name: 99f2107b03f8
+- name: 'JP日本(mibei77.com 米贝节点分享) #3'
+  type: vless
+  server: 62.106.75.2
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  servername: jp3.yohototo.top
+  client-fingerprint: unsafe
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
 - name: 'Telegram@vpnjey #9'
   obfs: salamander
   obfs-password: Telegram@vpnjey
@@ -64,16 +97,22 @@ proxies:
   tls: false
   type: hysteria2
   udp: true
-- name: 'US美国(mibei77.com 米贝节点分享) #45'
-  type: vless
-  server: nl.alpheratzz.org
-  port: 8443
-  uuid: fedcf544-dc4f-4160-affc-d6aa35fc7e58
+- type: vless
+  name: 'US美国(mibei77.com 米贝节点分享) #22'
+  server: 172.67.156.147
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
-  flow: xtls-rprx-vision
   tls: true
-  servername: api-v1-6b10251e.vmagnum.win
-  network: tcp
+  servername: jp3.yohototo.top
+  sni: jp3.yohototo.top
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
 - name: 'US美国(mibei77.com 米贝节点分享) #54'
   type: vmess
   server: 204.12.225.226
@@ -102,18 +141,41 @@ proxies:
     public-key: 3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE
     short-id: e572b6579ea525d4
   network: tcp
+- type: vless
+  name: US美国(mibei77.com 米贝节点分享) (7)_2
+  server: 139.84.242.103
+  port: 443
+  uuid: a1de0630-5786-48a0-84f6-dc6f2de10d6d
+  udp: true
+  tls: true
+  servername: vlso5.1d.mom
+  sni: vlso5.1d.mom
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /socks5=888:888@hkip.1d.mom:1080
+    headers:
+      Host: vlso5.1d.mom
+- type: vless
+  name: US美国(mibei77.com 米贝节点分享) (8)_2
+  server: 139.84.242.103
+  port: 443
+  uuid: a1de0630-5786-48a0-84f6-dc6f2de10d6d
+  udp: true
+  tls: true
+  servername: vlso5.1d.mom
+  sni: vlso5.1d.mom
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: vlso5.1d.mom
 - name: ❓Other_14|206KB/s|M003-260806 [7e4248e90
   type: vmess
   server: 23.162.200.198
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: tcp
-- name: ❓Other_2|102KB/s|C002-260622 [1dab58c8a0
-  type: vmess
-  server: 134.195.196.211
   port: 18000
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   alterId: 0
@@ -217,13 +279,6 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇩🇪DE-57.129.113.16-0254
-  type: ss
-  server: 57.129.113.16
-  port: 8388
-  cipher: chacha20-ietf-poly1305
-  password: NcAXc0UZI6yQJE1p8QmOv8
-  udp: true
 - name: 🇩🇪DE_4|95KB/s|M003-260806 [670b32b4123e]
   type: vless
   server: 196.196.204.137
@@ -259,27 +314,49 @@ proxies:
   cipher: aes-256-cfb
   password: U6qnYRhfyDmn8sgn
   udp: true
-- name: 🇪🇸ES-5.188.181.201-5705
+- name: 🇪🇸ES-5.188.181.201-0255
   type: ss
   server: 5.188.181.201
-  port: 9029
+  port: 9042
   cipher: aes-256-cfb
-  password: dU3DSNS8wYPXzEKw
+  password: S7KwUu7yBy58S3Ga
   udp: true
-- name: 🇫🇮FI_1|208KB/s|P002-260618 [e05ffa996447
-  network: ws
-  port: 14430
-  server: 193.188.21.253
-  sub_tag: P002-260618
-  tls: false
+- name: 🇪🇸ES-5.188.181.201-0256
+  type: ss
+  server: 5.188.181.201
+  port: 9014
+  cipher: aes-256-cfb
+  password: KnJGad3FqTvjqbaX
+  udp: true
+- name: 🇪🇸ES_1|212KB/s|M001-260618 [cec30611080c
+  cipher: aes-256-cfb
+  password: EXN3S3eQpjE7EJu8
+  port: 9027
+  server: 5.188.181.201
+  sub_tag: M001-260618
+  type: ss
+  udp: true
+- name: 🇫🇷FR-23.162.152.22-0177
+  type: ss
+  server: 23.162.152.22
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷FR_18|318KB/s|M003-260806 [268d908c074
   type: vless
+  server: 154.197.64.252
+  port: 443
+  uuid: b54d0b75-0f78-4251-a9bf-1bd559531184
   udp: true
-  uuid: 57f7772d-f5d6-4d8f-992d-5fa5e0d6da55
+  tls: true
+  servername: worker3.xerogo7967.workers.dev
+  client-fingerprint: firefox
+  network: ws
   ws-opts:
+    path: /JVfQVSkS4J96MY2Y
     headers:
-      Host: 193.188.21.253
-    path: /vless
-  servername: 193.188.21.253
+      Host: worker3.xerogo7967.workers.dev
 - name: 🇫🇷FR_1|1.3MB/s|M003-260806 [8c0c3579307f
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -302,32 +379,16 @@ proxies:
     public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
     short-id: '01'
   network: tcp
-- name: 🇫🇷FR_3|660KB/s|M003-260806 [5bc30a577262
-  type: hysteria2
-  server: 51.15.19.206
-  port: 8443
-  password: HowdyHysteria2023w0W
-  udp: true
-  sni: vkvd127.mycdn.me
-  skip-cert-verify: true
-  obfs: salamander
-  obfs-password: HysteriaHowdy
-- name: 🇫🇷[www.v2nodes.com] vless-FR-1...
-  network: ws
-  port: 14430
-  server: 138.124.70.41
-  servername: 138.124.70.41
-  tls: false
-  type: vless
-  uuid: 6cc745e3-4eb9-46c8-a4a1-85dee7b87edc
-  ws-opts:
-    headers:
-      Host: 138.124.70.41
-    path: /vless
-  udp: true
 - name: 🇬🇧GB-141.98.101.178-0263
   type: ss
   server: 141.98.101.178
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+  udp: true
+- name: 🇬🇧GB-141.98.101.181-0265
+  type: ss
+  server: 141.98.101.181
   port: 443
   cipher: aes-128-gcm
   password: shadowsocks
@@ -405,13 +466,6 @@ proxies:
 - name: 🇬🇧GB-82.38.31.208-0133
   type: ss
   server: 82.38.31.208
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 🇬🇧GB-82.38.31.210-0272
-  type: ss
-  server: 82.38.31.210
   port: 8080
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
@@ -508,6 +562,15 @@ proxies:
   skip-cert-verify: false
   udp: true
 - type: ss
+  name: '🇮🇹_IT_意大利_IPV4 #3'
+  server: 202.50.253.63
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  tls: false
+  skip-cert-verify: false
+  udp: true
+- type: ss
   name: '🇮🇹_IT_意大利_IPV4 #4'
   server: 202.50.253.18
   port: 19999
@@ -543,48 +606,12 @@ proxies:
   tls: false
   skip-cert-verify: false
   udp: true
-- auth: vps_hy2_password_2026
-  name: '🇯🇵 日本 | JPN #1'
-  password: vps_hy2_password_2026
-  port: 8443
-  server: 38.47.105.5
-  skip-cert-verify: true
-  sni: bing.com
-  tls: false
-  type: hysteria2
-  udp: true
 - name: 🇯🇵JP-168.138.205.100-0249
   type: ss
   server: 168.138.205.100
   port: 53758
   cipher: aes-128-gcm
   password: Bwlqh7GcFB
-  udp: true
-- name: 🇰🇷[www.v2nodes.com] vless-KR-1...
-  network: ws
-  port: 25555
-  server: 152.69.226.63
-  tls: false
-  type: vless
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
-  ws-opts:
-    path: /
-  udp: true
-- name: 🇱🇹LT_1|1.1MB/s|A004-260618 [a6c0aa7ced73
-  cipher: aes-256-cfb
-  password: y9VURyNzJWNRYEGQ
-  port: 9008
-  server: 195.238.126.20
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- name: 🇱🇹LT_2|236KB/s|A004-260618 [d1c324e2622e
-  cipher: aes-256-cfb
-  password: JCJpbRbQZNw9XFZG
-  port: 9078
-  server: 195.238.126.20
-  sub_tag: A004-260618
-  type: ss
   udp: true
 - name: 🇳🇱NL-109.201.152.181-0188
   type: ss
@@ -593,19 +620,12 @@ proxies:
   cipher: aes-128-cfb
   password: shadowsocks
   udp: true
-- name: 🇳🇱NL-193.29.139.223-0153
-  type: ss
-  server: 193.29.139.223
-  port: 8080
+- name: 🇳🇱NL_10|315KB/s|B007-260618 [123cd8d0ee4
   cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 🇳🇱NL_15|233KB/s|A003-260618 [041f865582a
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
+  password: QCXDxuDlTTMD7jtgHUjIoj
   port: 8080
-  server: 82.38.31.176
-  sub_tag: A003-260618
+  server: 193.29.139.168
+  sub_tag: B007-260618
   type: ss
   udp: true
 - name: 🇳🇱NL_1|272KB/s [290d7b07ba17]
@@ -733,7 +753,7 @@ proxies:
     method: GET
     path:
     - /x
-  name: '🇺🇸 美国 | USA #1'
+  name: '🇺🇸 美国 | USA #14'
   network: http
   port: 23567
   server: 172.245.106.236
@@ -829,6 +849,14 @@ proxies:
   uuid: ae908ff5-f749-402c-af25-e6e9aef4d6bb
   udp: true
   network: tcp
+- name: 🇺🇸US_2|77KB/s|M003-260806 [c353473e3ed2]
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 172.111.36.123
+  sub_tag: M003-260806
+  type: ss
+  udp: true
 - name: 🇺🇸US_3|1.1MB/s|M003-260806 [4fc02f1305d0
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -837,17 +865,6 @@ proxies:
   sub_tag: M003-260806
   type: ss
   udp: true
-- name: 🇺🇸US_3|74KB/s|B007-260618 [001a38056379]
-  type: vmess
-  server: 129.146.77.248
-  port: 39495
-  uuid: f836c736-87fc-4fde-aabc-00857ecdff3e
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  ws-opts:
-    path: /cctv13.m3u8
 - name: 🇺🇸US_9|197KB/s|C002-260622 [a26831edf597
   alterId: 0
   cipher: auto
@@ -862,6 +879,21 @@ proxies:
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   xudp: true
   packet-encoding: xudp
+- name: 🇺🇸US_9|229KB/s|M003-260806 [056671ed143a
+  alterId: 0
+  cipher: auto
+  network: tcp
+  port: 18000
+  server: 169.197.142.22
+  skip-cert-verify: false
+  sub_tag: M003-260806
+  tls: false
+  type: vmess
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  xudp: true
+  packet-encoding: xudp
+  servername: v2ray1.dozapp.xyz
 - type: vmess
   name: 🇺🇸_US_美国_IPV4
   server: 104.18.42.163

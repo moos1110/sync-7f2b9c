@@ -1,24 +1,24 @@
 {
   "status": "ok",
-  "started_at": "2026-12-17T15:10:49Z",
-  "finished_at": "2026-12-17T15:11:55Z",
-  "duration_sec": 66.2,
+  "started_at": "2026-12-17T20:37:23Z",
+  "finished_at": "2026-12-17T20:38:24Z",
+  "duration_sec": 60.5,
   "sources_total": 8,
   "sources_ok": 8,
-  "fetched_nodes": 11369,
-  "parsed_nodes": 11369,
-  "deduped_nodes": 8732,
-  "duplicates_removed": 2637,
+  "fetched_nodes": 11371,
+  "parsed_nodes": 11371,
+  "deduped_nodes": 8731,
+  "duplicates_removed": 2640,
   "candidates": 300,
   "checked_nodes": 300,
-  "alive_nodes": 188,
+  "alive_nodes": 189,
   "kept_nodes": 100,
-  "avg_latency_ms": 429,
+  "avg_latency_ms": 416,
   "protocols": {
-    "ss": 66,
-    "vless": 7,
-    "vmess": 18,
-    "hysteria2": 9
+    "ss": 67,
+    "vless": 6,
+    "hysteria2": 9,
+    "vmess": 18
   },
   "config_valid": true,
   "mihomo_version": "Mihomo Meta v1.19.35 linux amd64 with go1.26.12 Sat Dec 12 09:31:06 UTC 2026",
@@ -37,7 +37,7 @@
       "ok": true,
       "skipped": false,
       "bytes": 682647,
-      "elapsed_ms": 99,
+      "elapsed_ms": 142,
       "error": ""
     },
     {
@@ -45,7 +45,7 @@
       "ok": true,
       "skipped": false,
       "bytes": 646873,
-      "elapsed_ms": 13,
+      "elapsed_ms": 104,
       "error": ""
     },
     {
@@ -53,15 +53,15 @@
       "ok": true,
       "skipped": false,
       "bytes": 1168525,
-      "elapsed_ms": 58,
+      "elapsed_ms": 10,
       "error": ""
     },
     {
       "name": "pawdroid-free-servers",
       "ok": true,
       "skipped": false,
-      "bytes": 6112,
-      "elapsed_ms": 16,
+      "bytes": 6056,
+      "elapsed_ms": 8,
       "error": ""
     },
     {
@@ -69,7 +69,7 @@
       "ok": true,
       "skipped": false,
       "bytes": 6544,
-      "elapsed_ms": 60,
+      "elapsed_ms": 10,
       "error": ""
     },
     {
@@ -85,9 +85,9 @@
       "ok": true,
       "skipped": false,
       "bytes": 6708,
-      "elapsed_ms": 9,
+      "elapsed_ms": 10,
       "error": ""
     }
   ],
-  "proxies_hash": "55f30925fb2a29fe"
+  "proxies_hash": "85e9d0d5f180a3eb"
 }

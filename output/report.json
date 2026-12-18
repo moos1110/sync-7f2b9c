@@ -1,24 +1,24 @@
 {
   "status": "ok",
-  "started_at": "2026-12-17T20:37:23Z",
-  "finished_at": "2026-12-17T20:38:24Z",
-  "duration_sec": 60.5,
+  "started_at": "2026-12-18T05:33:49Z",
+  "finished_at": "2026-12-18T05:34:40Z",
+  "duration_sec": 51.1,
   "sources_total": 8,
   "sources_ok": 8,
-  "fetched_nodes": 11371,
-  "parsed_nodes": 11371,
-  "deduped_nodes": 8731,
-  "duplicates_removed": 2640,
+  "fetched_nodes": 11374,
+  "parsed_nodes": 11374,
+  "deduped_nodes": 8758,
+  "duplicates_removed": 2616,
   "candidates": 300,
   "checked_nodes": 300,
-  "alive_nodes": 189,
+  "alive_nodes": 221,
   "kept_nodes": 100,
-  "avg_latency_ms": 416,
+  "avg_latency_ms": 308,
   "protocols": {
-    "ss": 67,
     "vless": 6,
-    "hysteria2": 9,
-    "vmess": 18
+    "ss": 70,
+    "vmess": 16,
+    "hysteria2": 8
   },
   "config_valid": true,
   "mihomo_version": "Mihomo Meta v1.19.35 linux amd64 with go1.26.12 Sat Dec 12 09:31:06 UTC 2026",
@@ -29,7 +29,7 @@
       "ok": true,
       "skipped": false,
       "bytes": 1184918,
-      "elapsed_ms": 156,
+      "elapsed_ms": 160,
       "error": ""
     },
     {
@@ -37,7 +37,7 @@
       "ok": true,
       "skipped": false,
       "bytes": 682647,
-      "elapsed_ms": 142,
+      "elapsed_ms": 190,
       "error": ""
     },
     {
@@ -45,7 +45,7 @@
       "ok": true,
       "skipped": false,
       "bytes": 646873,
-      "elapsed_ms": 104,
+      "elapsed_ms": 215,
       "error": ""
     },
     {
@@ -53,31 +53,31 @@
       "ok": true,
       "skipped": false,
       "bytes": 1168525,
-      "elapsed_ms": 10,
+      "elapsed_ms": 20,
       "error": ""
     },
     {
       "name": "pawdroid-free-servers",
       "ok": true,
       "skipped": false,
-      "bytes": 6056,
-      "elapsed_ms": 8,
+      "bytes": 9152,
+      "elapsed_ms": 16,
       "error": ""
     },
     {
       "name": "ripaojiedian-freenode",
       "ok": true,
       "skipped": false,
-      "bytes": 6544,
-      "elapsed_ms": 10,
+      "bytes": 6816,
+      "elapsed_ms": 15,
       "error": ""
     },
     {
       "name": "ermaozi-get-subscribe",
       "ok": true,
       "skipped": false,
-      "bytes": 737571,
-      "elapsed_ms": 10,
+      "bytes": 742556,
+      "elapsed_ms": 16,
       "error": ""
     },
     {
@@ -85,9 +85,9 @@
       "ok": true,
       "skipped": false,
       "bytes": 6708,
-      "elapsed_ms": 10,
+      "elapsed_ms": 190,
       "error": ""
     }
   ],
-  "proxies_hash": "85e9d0d5f180a3eb"
+  "proxies_hash": "84eabab985b5d317"
 }

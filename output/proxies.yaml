@@ -1,5 +1,46 @@
 # 由 auto-free-proxy-pool 自动生成，请勿手工修改
 proxies:
+- type: vmess
+  name: 'CA加拿大(mibei77.com 米贝节点分享) #18'
+  server: 178.93.212.125
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: false
+- name: 'CA加拿大(mibei77.com 米贝节点分享) #29'
+  type: vmess
+  server: 178.93.212.141
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  network: tcp
+- type: ss
+  name: 'US美国(mibei77.com 米贝节点分享) #36'
+  server: 38.121.43.112
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- type: ss
+  name: 'US美国(mibei77.com 米贝节点分享) #82'
+  server: 167.88.62.42
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
 - name: ❓Other_25|77KB/s|A004-260618 [4d94338475
   type: vless
   server: 154.40.137.87
@@ -14,14 +55,22 @@ proxies:
     public-key: 6f45-R8BVMbqU6BUjTTw-edUuD-Ec3IFVu9jlL-f-ng
     short-id: 93923204863bd5bd
   network: tcp
-- name: ❓Other_36|246KB/s|A004-260618 [35fe45713
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 82.38.31.187
-  sub_tag: A004-260618
+- name: ❓Other_29|111KB/s|A001-260618 [db77c0e7c
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.114.120.221
+  sub_tag: A001-260618
   type: ss
   udp: true
+- name: ❓Other_31|121KB/s|M003-260806 [c1336d88b
+  type: hysteria2
+  server: 128.254.186.38
+  port: 13337
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  udp: true
+  sni: 127.0.0.1
+  skip-cert-verify: true
 - name: ❓Other_38|329KB/s|A004-260618 [2d890ccc7
   alterId: 0
   cipher: auto
@@ -52,6 +101,35 @@ proxies:
   xudp: true
   packet-encoding: xudp
   servername: xmfhlpy.com
+- type: vmess
+  name: '美国(yudou99.com 玉豆分享) #10'
+  server: 176.126.194.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: false
+- type: ss
+  name: '英国(yudou99.com 玉豆分享) #13'
+  server: 82.153.233.63
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- name: 🇦🇹AT_1|213KB/s|A001-260618 [3d95e1406215
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.110.60.9
+  sub_tag: A001-260618
+  type: ss
+  udp: true
 - name: 🇨🇦CA_13|769KB/s|A004-260618 [c001dc3cfab
   alterId: 0
   cipher: auto
@@ -67,6 +145,35 @@ proxies:
   xudp: true
   packet-encoding: xudp
   servername: xmfhlpy.com
+- name: 🇨🇦CA_15|361KB/s|M003-260806 [742f2e377b1
+  alterId: 0
+  cipher: auto
+  network: tcp
+  port: 18000
+  server: 134.195.196.211
+  skip-cert-verify: false
+  sub_tag: M003-260806
+  tls: false
+  type: vmess
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  xudp: true
+  packet-encoding: xudp
+  servername: /?telegram---planb_net---planb_net---planb_net---planb_net
+- name: 🇨🇦CA_15|549KB/s|A004-260618 [7361f2e1ccb
+  alterId: 0
+  cipher: auto
+  network: raw
+  port: 18000
+  server: 23.162.200.198
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: false
+  type: vmess
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  xudp: true
+  packet-encoding: xudp
 - name: 🇨🇦CA_17|867KB/s|M003-260806 [68a9f090d6a
   cipher: chacha20-ietf-poly1305
   password: PmCqK98WqhSC
@@ -128,7 +235,7 @@ proxies:
   xudp: true
   packet-encoding: xudp
   servername: '@vpnine1'
-- name: 🇨🇭CH-178.94.213.9-0158
+- name: 🇨🇭CH-178.94.213.9-0180
   type: ss
   server: 178.94.213.9
   port: 19999
@@ -198,6 +305,14 @@ proxies:
   xudp: true
   packet-encoding: xudp
   servername: xmfhlpy.com
+- name: 🇩🇪DE_53|226KB/s|M003-260806 [0cc0abfa27c
+  type: hysteria2
+  server: uk-tube-01.stre4m.net
+  port: 13337
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  udp: true
+  sni: uk-tube-01.stre4m.net
+  skip-cert-verify: true
 - name: 🇩🇪DE_59|3.2MB/s|M003-260806 [85e2c4ac3b6
   cipher: rc4-md5
   password: 14fFPrbezE3HDZzsMOr6
@@ -213,6 +328,14 @@ proxies:
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   udp: true
   sni: mother-earth.fyi#
+  skip-cert-verify: true
+- name: 🇩🇪DE_76|2.4MB/s|B006-260618 [b0fa7f8afd0
+  type: hysteria2
+  server: 128.254.186.38
+  port: 13337
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  udp: true
+  sni: mother-earth.fyi
   skip-cert-verify: true
 - name: 🇩🇪DE_90|1.7MB/s|M003-260806 [ec8f4eabe5d
   type: hysteria2
@@ -238,28 +361,14 @@ proxies:
   sub_tag: B006-260618
   type: ss
   udp: true
-- name: 🇫🇷FR_107|5.3MB/s|M003-260806 [aa8c93cc87
-  type: hysteria2
-  server: 62.210.124.146
-  port: 22000
-  password: dongtaiwang.com
+- name: 🇫🇷FR_1|123KB/s|A001-260618 [34a826630e35
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 23.162.152.22
+  sub_tag: A001-260618
+  type: ss
   udp: true
-  sni: www.microsoft.com
-  skip-cert-verify: true
-- name: 🇫🇷FR_35|708KB/s|M003-260806 [b2f688e7278
-  type: vless
-  server: 45.135.235.255
-  port: 443
-  uuid: fc8c97f4-2864-4ded-9c16-c0393c49831a
-  udp: true
-  tls: true
-  servername: worker3.hefil40378.workers.dev
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /FVY1GD1e5FxKmN08
-    headers:
-      Host: worker3.hefil40378.workers.dev
 - name: 🇫🇷FR_49|305KB/s|M003-260806 [8c0c3579307
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -268,36 +377,22 @@ proxies:
   sub_tag: M003-260806
   type: ss
   udp: true
-- name: 🇫🇷FR_5|277KB/s|A001-260618 [34a826630e35
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 23.162.152.22
-  sub_tag: A001-260618
-  type: ss
+- name: 🇫🇷FR_91|2.1MB/s|B006-260618 [8faa16dddaf
+  alterId: 0
+  cipher: auto
+  network: tcp
+  port: 1270
+  server: 23.162.152.127
+  skip-cert-verify: false
+  sub_tag: B006-260618
+  tls: true
+  type: vmess
   udp: true
-- name: 🇬🇧GB-82.110.60.9-0155
-  type: ss
-  server: 82.110.60.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧GB-82.38.31.192-0177
-  type: ss
-  server: 82.38.31.192
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 🇬🇧GB-82.38.31.219-5745
-  type: ss
-  server: 82.38.31.219
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 🇬🇧GB_1|2.5MB/s|A004-260618 [b565fc18d33a
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  packet-encoding: xudp
+  servername: xmfhlpy.com
+- name: 🇬🇧GB_1|65KB/s|A004-260618 [b565fc18d33a]
   cipher: rc4-md5
   password: 14fFPrbezE3HDZzsMOr6
   port: 8080
@@ -403,28 +498,12 @@ proxies:
   tls: false
   skip-cert-verify: false
   udp: true
-- name: 🇳🇱NL_103|5.2MB/s|A004-260618 [661626c9a5
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 82.38.31.193
-  sub_tag: A004-260618
-  type: ss
-  udp: true
 - name: 🇳🇱NL_106|4.9MB/s|B006-260618 [04f66f6f0a
   cipher: chacha20-ietf-poly1305
   password: oZIoA69Q8yhcQV8ka3Pa3A
   port: 8080
   server: 82.38.31.61
   sub_tag: B006-260618
-  type: ss
-  udp: true
-- name: 🇳🇱NL_107|4.1MB/s|B007-260618 [bad5d6b0dd
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 82.38.31.179
-  sub_tag: B007-260618
   type: ss
   udp: true
 - name: 🇳🇱NL_111|3.3MB/s|B007-260618 [e6ed7d4e91
@@ -449,22 +528,6 @@ proxies:
   sub_tag: B007-260618
   type: ss
   udp: true
-- name: 🇳🇱NL_14|4.1MB/s|B007-260618 [a60709d95a1
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 82.38.31.218
-  sub_tag: B007-260618
-  type: ss
-  udp: true
-- name: 🇳🇱NL_17|2.0MB/s|A001-260618 [9a980e3f653
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.241.19.36
-  sub_tag: A001-260618
-  type: ss
-  udp: true
 - name: 🇳🇱NL_17|4.4MB/s|B007-260618 [61c4f389401
   cipher: aes-128-cfb
   password: shadowsocks
@@ -478,6 +541,14 @@ proxies:
   password: oZIoA69Q8yhcQV8ka3Pa3A
   port: 8080
   server: 82.38.31.46
+  sub_tag: A001-260618
+  type: ss
+  udp: true
+- name: 🇳🇱NL_21|108KB/s|A001-260618 [9a980e3f653
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.241.19.36
   sub_tag: A001-260618
   type: ss
   udp: true
@@ -536,35 +607,12 @@ proxies:
   server: 82.38.31.191
   type: ss
   udp: true
-- name: 🇳🇱NL_61|482KB/s [7c18ef256e3c]
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 82.38.31.183
-  type: ss
-  udp: true
 - name: 🇳🇱NL_63|4.3MB/s|B004-260618 [c70d235d7b5
   cipher: chacha20-ietf-poly1305
   password: QCXDxuDlTTMD7jtgHUjIoj
   port: 8080
   server: 193.29.139.168
   sub_tag: B004-260618
-  type: ss
-  udp: true
-- name: 🇳🇱NL_68|1.1MB/s|A004-260618 [8d7fbaa2506
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 82.38.31.186
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- name: 🇳🇱NL_6|4.1MB/s|A003-260618 [f1a3aba91519
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 82.38.31.212
-  sub_tag: A003-260618
   type: ss
   udp: true
 - name: 🇳🇱NL_78|3.6MB/s|B007-260618 [cbbc324a46f
@@ -611,13 +659,6 @@ proxies:
   sub_tag: B007-260618
   type: ss
   udp: true
-- name: 🇳🇱NL_99|2.3MB/s|A001-260618 [52c2a5965bd
-  type: hysteria2
-  server: 217.60.94.247
-  port: 443
-  password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
-  udp: true
-  sni: dc1.evilnet.lat
 - name: 🇸🇪SE_1|1.9MB/s|M003-260806 [ed43c082a1d4
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -626,9 +667,16 @@ proxies:
   sub_tag: M003-260806
   type: ss
   udp: true
-- name: 🇺🇸US-185.116.172.18-0112
+- name: 🇺🇸US-185.116.172.18-0234
   type: ss
   server: 185.116.172.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸US-38.128.66.160-0582
+  type: ss
+  server: 38.128.66.160
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -672,14 +720,6 @@ proxies:
   sub_tag: A004-260618
   type: ss
   udp: true
-- name: 🇺🇸US_117|323KB/s|A004-260618 [1feecb3b9b
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-  port: 8080
-  server: 98.98.79.198
-  sub_tag: A004-260618
-  type: ss
-  udp: true
 - name: 🇺🇸US_118|685KB/s|A004-260618 [62be9ab56a
   cipher: chacha20-ietf-poly1305
   password: 6yzcGxLalx0T
@@ -688,21 +728,6 @@ proxies:
   sub_tag: A004-260618
   type: ss
   udp: true
-- name: 🇺🇸US_11|87KB/s|A004-260618 [5cff9b2d8f9e
-  alterId: 0
-  cipher: auto
-  network: tcp
-  port: 18000
-  server: 84.17.41.2
-  skip-cert-verify: false
-  sub_tag: A004-260618
-  tls: false
-  type: vmess
-  udp: true
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  xudp: true
-  packet-encoding: xudp
-  servername: server22.9966338.xyz
 - name: 🇺🇸US_126|454KB/s|A004-260618 [d92318afee
   cipher: rc4-md5
   password: 14fFPrbezE3HDZzsMOr6
@@ -727,20 +752,6 @@ proxies:
   sub_tag: B007-260618
   type: ss
   udp: true
-- name: 🇺🇸US_15|275KB/s|A004-260618 [eff51c69a7f
-  alterId: 0
-  cipher: auto
-  network: tcp
-  port: 18000
-  server: 38.91.107.49
-  skip-cert-verify: false
-  sub_tag: A004-260618
-  tls: false
-  type: vmess
-  udp: true
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  xudp: true
-  packet-encoding: xudp
 - name: 🇺🇸US_165|639KB/s|A004-260618 [403671ce8b
   alterId: 0
   cipher: auto
@@ -761,6 +772,14 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 38.121.43.18
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- name: 🇺🇸US_167|921KB/s|A004-260618 [0267784556
+  cipher: aes-256-gcm
+  password: pKEW8JPByTVTLtM
+  port: 4444
+  server: 15.204.247.244
   sub_tag: A004-260618
   type: ss
   udp: true
@@ -802,6 +821,14 @@ proxies:
   xudp: true
   packet-encoding: xudp
   servername: xmfhlpy.com
+- name: 🇺🇸US_258|584KB/s|M003-260806 [d8b511f03d
+  type: hysteria2
+  server: 47.89.232.46
+  port: 8443
+  password: 4afd4e1b1b0edd429b10d800a1cf64a7
+  udp: true
+  sni: hysteria2.local
+  skip-cert-verify: true
 - name: 🇺🇸US_26|318KB/s|M003-260806 [13fe15e9bb5
   alterId: 0
   cipher: auto
@@ -823,6 +850,14 @@ proxies:
   port: 443
   server: 47.251.252.188
   sub_tag: M003-260806
+  type: ss
+  udp: true
+- name: 🇺🇸US_40|986KB/s|A004-260618 [1feecb3b9b0
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+  port: 8080
+  server: 98.98.79.198
+  sub_tag: A004-260618
   type: ss
   udp: true
 - name: 🇺🇸US_41|662KB/s|A004-260618 [32509910f4e
@@ -886,23 +921,6 @@ proxies:
   sub_tag: B007-260618
   type: ss
   udp: true
-- name: 🇺🇸US_70|449KB/s|B007-260618 [f739e8a89bc
-  alpn:
-  - ''
-  alterId: 0
-  cipher: auto
-  network: tcp
-  port: 18000
-  server: 84.17.41.2
-  skip-cert-verify: false
-  sub_tag: B007-260618
-  tls: false
-  type: vmess
-  udp: true
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  xudp: true
-  packet-encoding: xudp
-  servername: bj1aa2zyjxyamyuk.v%3dns.vip
 - name: 🇺🇸US_86|159KB/s|B004-260618 [2bef162c743
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -933,12 +951,5 @@ proxies:
   port: 19999
   server: 38.22.17.129
   sub_tag: B007-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: '🇺🇸[www.v2nodes.com] ss-US-1625... #13'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.128.66.160
   type: ss
   udp: true

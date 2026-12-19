@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "started_at": "2026-12-19T19:52:15Z",
-  "finished_at": "2026-12-19T19:53:09Z",
-  "duration_sec": 53.5,
+  "started_at": "2026-12-19T23:09:47Z",
+  "finished_at": "2026-12-19T23:10:30Z",
+  "duration_sec": 43.0,
   "sources_total": 8,
   "sources_ok": 8,
   "fetched_nodes": 13474,
@@ -11,13 +11,14 @@
   "duplicates_removed": 3736,
   "candidates": 300,
   "checked_nodes": 300,
-  "alive_nodes": 211,
+  "alive_nodes": 240,
   "kept_nodes": 100,
-  "avg_latency_ms": 217,
+  "avg_latency_ms": 342,
   "protocols": {
-    "vmess": 24,
-    "ss": 67,
-    "vless": 9
+    "vmess": 22,
+    "ss": 70,
+    "hysteria2": 1,
+    "vless": 7
   },
   "config_valid": true,
   "mihomo_version": "Mihomo Meta v1.19.35 linux amd64 with go1.26.12 Sat Dec 12 09:31:06 UTC 2026",
@@ -28,7 +29,7 @@
       "ok": true,
       "skipped": false,
       "bytes": 1744823,
-      "elapsed_ms": 164,
+      "elapsed_ms": 205,
       "error": ""
     },
     {
@@ -36,7 +37,7 @@
       "ok": true,
       "skipped": false,
       "bytes": 1087187,
-      "elapsed_ms": 50,
+      "elapsed_ms": 110,
       "error": ""
     },
     {
@@ -44,7 +45,7 @@
       "ok": true,
       "skipped": false,
       "bytes": 218461,
-      "elapsed_ms": 31,
+      "elapsed_ms": 10,
       "error": ""
     },
     {
@@ -52,15 +53,15 @@
       "ok": true,
       "skipped": false,
       "bytes": 1147127,
-      "elapsed_ms": 42,
+      "elapsed_ms": 111,
       "error": ""
     },
     {
       "name": "pawdroid-free-servers",
       "ok": true,
       "skipped": false,
-      "bytes": 9184,
-      "elapsed_ms": 16,
+      "bytes": 7992,
+      "elapsed_ms": 83,
       "error": ""
     },
     {
@@ -68,7 +69,7 @@
       "ok": true,
       "skipped": false,
       "bytes": 6816,
-      "elapsed_ms": 13,
+      "elapsed_ms": 9,
       "error": ""
     },
     {
@@ -76,7 +77,7 @@
       "ok": true,
       "skipped": false,
       "bytes": 721272,
-      "elapsed_ms": 16,
+      "elapsed_ms": 10,
       "error": ""
     },
     {
@@ -84,9 +85,9 @@
       "ok": true,
       "skipped": false,
       "bytes": 6708,
-      "elapsed_ms": 44,
+      "elapsed_ms": 56,
       "error": ""
     }
   ],
-  "proxies_hash": "9273b39509dbbff7"
+  "proxies_hash": "8137df128c5973ba"
 }

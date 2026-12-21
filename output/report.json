@@ -1,23 +1,22 @@
 {
   "status": "ok",
-  "started_at": "2026-12-20T23:39:54Z",
-  "finished_at": "2026-12-20T23:40:31Z",
-  "duration_sec": 37.9,
+  "started_at": "2026-12-21T05:51:43Z",
+  "finished_at": "2026-12-21T05:52:18Z",
+  "duration_sec": 34.9,
   "sources_total": 8,
   "sources_ok": 8,
-  "fetched_nodes": 18073,
-  "parsed_nodes": 18073,
-  "deduped_nodes": 10698,
-  "duplicates_removed": 7375,
+  "fetched_nodes": 18167,
+  "parsed_nodes": 18167,
+  "deduped_nodes": 10769,
+  "duplicates_removed": 7398,
   "candidates": 300,
   "checked_nodes": 300,
-  "alive_nodes": 252,
+  "alive_nodes": 261,
   "kept_nodes": 100,
-  "avg_latency_ms": 207,
+  "avg_latency_ms": 238,
   "protocols": {
-    "vmess": 23,
+    "vmess": 25,
     "ss": 68,
-    "hysteria2": 2,
     "vless": 7
   },
   "config_valid": true,
@@ -29,7 +28,7 @@
       "ok": true,
       "skipped": false,
       "bytes": 2066400,
-      "elapsed_ms": 153,
+      "elapsed_ms": 103,
       "error": ""
     },
     {
@@ -37,7 +36,7 @@
       "ok": true,
       "skipped": false,
       "bytes": 1409951,
-      "elapsed_ms": 98,
+      "elapsed_ms": 306,
       "error": ""
     },
     {
@@ -45,39 +44,39 @@
       "ok": true,
       "skipped": false,
       "bytes": 1173412,
-      "elapsed_ms": 66,
+      "elapsed_ms": 206,
       "error": ""
     },
     {
       "name": "mahdibland-sub-merge",
       "ok": true,
       "skipped": false,
-      "bytes": 1139394,
-      "elapsed_ms": 34,
+      "bytes": 1160248,
+      "elapsed_ms": 97,
       "error": ""
     },
     {
       "name": "pawdroid-free-servers",
       "ok": true,
       "skipped": false,
-      "bytes": 8368,
-      "elapsed_ms": 8,
+      "bytes": 1188,
+      "elapsed_ms": 16,
       "error": ""
     },
     {
       "name": "ripaojiedian-freenode",
       "ok": true,
       "skipped": false,
-      "bytes": 6816,
-      "elapsed_ms": 12,
+      "bytes": 9224,
+      "elapsed_ms": 17,
       "error": ""
     },
     {
       "name": "ermaozi-get-subscribe",
       "ok": true,
       "skipped": false,
-      "bytes": 674190,
-      "elapsed_ms": 9,
+      "bytes": 709772,
+      "elapsed_ms": 17,
       "error": ""
     },
     {
@@ -85,9 +84,9 @@
       "ok": true,
       "skipped": false,
       "bytes": 6708,
-      "elapsed_ms": 37,
+      "elapsed_ms": 16,
       "error": ""
     }
   ],
-  "proxies_hash": "ff87c1a103ca27b8"
+  "proxies_hash": "febe91a8bd3671a5"
 }

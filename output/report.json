@@ -1,23 +1,23 @@
 {
   "status": "ok",
-  "started_at": "2026-12-21T05:51:43Z",
-  "finished_at": "2026-12-21T05:52:18Z",
-  "duration_sec": 34.9,
+  "started_at": "2026-12-21T17:58:09Z",
+  "finished_at": "2026-12-21T17:59:01Z",
+  "duration_sec": 52.1,
   "sources_total": 8,
   "sources_ok": 8,
-  "fetched_nodes": 18167,
-  "parsed_nodes": 18167,
-  "deduped_nodes": 10769,
-  "duplicates_removed": 7398,
+  "fetched_nodes": 18710,
+  "parsed_nodes": 18710,
+  "deduped_nodes": 11212,
+  "duplicates_removed": 7498,
   "candidates": 300,
   "checked_nodes": 300,
-  "alive_nodes": 261,
+  "alive_nodes": 249,
   "kept_nodes": 100,
-  "avg_latency_ms": 238,
+  "avg_latency_ms": 322,
   "protocols": {
-    "vmess": 25,
-    "ss": 68,
-    "vless": 7
+    "vmess": 29,
+    "ss": 65,
+    "vless": 6
   },
   "config_valid": true,
   "mihomo_version": "Mihomo Meta v1.19.35 linux amd64 with go1.26.12 Sat Dec 12 09:31:06 UTC 2026",
@@ -27,16 +27,16 @@
       "name": "barabama-merged-yaml",
       "ok": true,
       "skipped": false,
-      "bytes": 2066400,
-      "elapsed_ms": 103,
+      "bytes": 2173966,
+      "elapsed_ms": 262,
       "error": ""
     },
     {
       "name": "barabama-merged-uri",
       "ok": true,
       "skipped": false,
-      "bytes": 1409951,
-      "elapsed_ms": 306,
+      "bytes": 1520454,
+      "elapsed_ms": 157,
       "error": ""
     },
     {
@@ -44,7 +44,7 @@
       "ok": true,
       "skipped": false,
       "bytes": 1173412,
-      "elapsed_ms": 206,
+      "elapsed_ms": 129,
       "error": ""
     },
     {
@@ -52,15 +52,15 @@
       "ok": true,
       "skipped": false,
       "bytes": 1160248,
-      "elapsed_ms": 97,
+      "elapsed_ms": 120,
       "error": ""
     },
     {
       "name": "pawdroid-free-servers",
       "ok": true,
       "skipped": false,
-      "bytes": 1188,
-      "elapsed_ms": 16,
+      "bytes": 1160,
+      "elapsed_ms": 5,
       "error": ""
     },
     {
@@ -68,15 +68,15 @@
       "ok": true,
       "skipped": false,
       "bytes": 9224,
-      "elapsed_ms": 17,
+      "elapsed_ms": 4,
       "error": ""
     },
     {
       "name": "ermaozi-get-subscribe",
       "ok": true,
       "skipped": false,
-      "bytes": 709772,
-      "elapsed_ms": 17,
+      "bytes": 738650,
+      "elapsed_ms": 76,
       "error": ""
     },
     {
@@ -84,9 +84,9 @@
       "ok": true,
       "skipped": false,
       "bytes": 6708,
-      "elapsed_ms": 16,
+      "elapsed_ms": 74,
       "error": ""
     }
   ],
-  "proxies_hash": "febe91a8bd3671a5"
+  "proxies_hash": "66a010f1c33563e0"
 }

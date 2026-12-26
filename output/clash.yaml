@@ -39,6 +39,18 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   network: tcp
 - type: vmess
+  name: 'US美国(mibei77.com 米贝节点分享) #23'
+  server: 176.126.194.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: false
+- type: vmess
   name: 'US美国(mibei77.com 米贝节点分享) #87'
   server: 173.232.182.179
   port: 1270
@@ -89,23 +101,6 @@ proxies:
   xudp: true
   packet-encoding: xudp
   servername: xmfhlpy.com
-- name: 🇨🇦CA_18|1.0MB/s|M003-260806 [087d6afd894
-  alpn:
-  - ''
-  alterId: 0
-  cipher: auto
-  network: tcp
-  port: 18000
-  server: 23.162.200.198
-  skip-cert-verify: false
-  sub_tag: M003-260806
-  tls: false
-  type: vmess
-  udp: true
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  xudp: true
-  packet-encoding: xudp
-  servername: 23.162.200.198
 - name: 🇨🇦CA_190|1.1MB/s|A004-260618 [1a8b0abbc8
   alterId: 0
   cipher: auto
@@ -129,34 +124,6 @@ proxies:
   sub_tag: M003-260806
   type: ss
   udp: true
-- name: 🇨🇦CA_31|1.2MB/s|A004-260618 [7361f2e1ccb
-  alterId: 0
-  cipher: auto
-  network: raw
-  port: 18000
-  server: 23.162.200.198
-  skip-cert-verify: false
-  sub_tag: A004-260618
-  tls: false
-  type: vmess
-  udp: true
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  xudp: true
-  packet-encoding: xudp
-- name: 🇨🇦CA_33|1.1MB/s|A004-260618 [9292c514773
-  alterId: 0
-  cipher: auto
-  network: tcp
-  port: 18000
-  server: 23.162.200.198
-  skip-cert-verify: false
-  sub_tag: A004-260618
-  tls: false
-  type: vmess
-  udp: true
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  xudp: true
-  packet-encoding: xudp
 - name: 🇨🇦CA_34|1000KB/s|A004-260618 [c76cffa384
   alterId: 0
   cipher: auto
@@ -195,20 +162,6 @@ proxies:
   xudp: true
   packet-encoding: xudp
   servername: xmfhlpy.com
-- name: 🇨🇦CA_5|1.2MB/s|C002-260622 [b288713e49df
-  alterId: 0
-  cipher: auto
-  network: tcp
-  port: 18000
-  server: 134.195.196.211
-  skip-cert-verify: false
-  sub_tag: C002-260622
-  tls: false
-  type: vmess
-  udp: true
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  xudp: true
-  packet-encoding: xudp
 - name: 🇨🇦CA_6|1.1MB/s|A004-260618 [3770023c3c83
   cipher: rc4-md5
   password: 14fFPrbezE3HDZzsMOr6
@@ -217,20 +170,14 @@ proxies:
   sub_tag: A004-260618
   type: ss
   udp: true
-- name: 🇺🇸US_1347|632KB/s|A004-260618 [6914da9ef
-  type: vless
-  server: 162.251.60.30
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: 🇯🇵JP_34|636KB/s|C001-260618 [40a0c43ccb1
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 136.176.200.9
+  sub_tag: C001-260618
+  type: ss
   udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  network: tcp
 - name: 🇺🇸US_1382|868KB/s|F003-260618 [18af0800d
   type: vless
   server: 68.67.199.70
@@ -267,6 +214,21 @@ proxies:
   sub_tag: B004-260618
   type: ss
   udp: true
+- name: 🇺🇸US_141|1.5MB/s|A004-260618 [5cff9b2d8f
+  alterId: 0
+  cipher: auto
+  network: tcp
+  port: 18000
+  server: 84.17.41.2
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: false
+  type: vmess
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  xudp: true
+  packet-encoding: xudp
+  servername: server22.9966338.xyz
 - name: 🇺🇸US_151|1.4MB/s|A004-260618 [cb4b99573f
   alterId: 0
   cipher: auto
@@ -445,6 +407,20 @@ proxies:
   xudp: true
   packet-encoding: xudp
   servername: xmfhlpy.com
+- name: 🇺🇸US_1715|1.2MB/s|M003-260806 [7aba4a796
+  type: vless
+  server: 68.67.199.61
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  network: tcp
 - name: 🇺🇸US_1731|835KB/s|M003-260806 [08ccee055
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -565,6 +541,14 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   network: tcp
   servername: xmfhlpy.com
+- name: 🇺🇸US_1990|1.1MB/s|A004-260618 [9d78c4b33
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 142.202.48.118
+  sub_tag: A004-260618
+  type: ss
+  udp: true
 - name: 🇺🇸US_2010|1.1MB/s|B007-260618 [fb2b0461c
   alterId: 0
   cipher: auto
@@ -610,6 +594,21 @@ proxies:
   udp: true
   sni: 16.216.65.131
   skip-cert-verify: true
+- name: 🇺🇸US_2083|1.8MB/s|A004-260618 [649bcc662
+  alterId: 0
+  cipher: auto
+  network: raw
+  port: 11371
+  server: 173.232.182.150
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  packet-encoding: xudp
+  servername: xmfhlpy.com
 - name: 🇺🇸US_208|1.0MB/s|B007-260618 [ff0bd7ec16
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -684,6 +683,14 @@ proxies:
   sub_tag: A004-260618
   type: ss
   udp: true
+- name: 🇺🇸US_29|965KB/s|A004-260618 [521cf4839e9
+  cipher: aes-256-gcm
+  password: kDWvXYZoTBcGkC4
+  port: 8881
+  server: 15.204.246.108
+  sub_tag: A004-260618
+  type: ss
+  udp: true
 - name: 🇺🇸US_319|1011KB/s|M003-260806 [f6d8f9688
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -707,6 +714,20 @@ proxies:
   xudp: true
   packet-encoding: xudp
   servername: xmfhlpy.com
+- name: 🇺🇸US_332|1.6MB/s|B004-260618 [61033a6ddf
+  alterId: 0
+  cipher: auto
+  network: tcp
+  port: 18000
+  server: 84.17.41.2
+  skip-cert-verify: false
+  sub_tag: B004-260618
+  tls: false
+  type: vmess
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  xudp: true
+  packet-encoding: xudp
 - name: 🇺🇸US_349|1.0MB/s|A004-260618 [403671ce8b
   alterId: 0
   cipher: auto
@@ -767,28 +788,21 @@ proxies:
   xudp: true
   packet-encoding: xudp
   servername: xmfhlpy.com
-- name: 🇺🇸US_3|1.2MB/s|B004-260618 [ef19814cc39d
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.91.100.39
-  sub_tag: B004-260618
-  type: ss
-  udp: true
-- name: 🇺🇸US_404|887KB/s|A004-260618 [ca93f89b2a
-  type: vless
-  server: 198.46.187.31
-  port: 52001
-  uuid: 408f08d0-898a-43ab-80b8-574c739ecfb1
-  udp: true
-  flow: xtls-rprx-vision
+- name: 🇺🇸US_373|1.2MB/s|A004-260618 [d7882549f4
+  alterId: 0
+  cipher: auto
+  network: raw
+  port: 1270
+  server: 38.64.138.135
+  skip-cert-verify: false
+  sub_tag: A004-260618
   tls: true
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: BlGA_6mnhd_yhrrlaD48mnFsp4oZaI-TCC1RNoYSuis
-    short-id: ef48b69e71f89afb
-  network: tcp
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  packet-encoding: xudp
+  servername: xmfhlpy.com
 - name: 🇺🇸US_418|859KB/s|A004-260618 [4d94338475
   type: vless
   server: 154.40.137.87
@@ -947,21 +961,6 @@ proxies:
   sub_tag: B006-260618
   type: ss
   udp: true
-- name: 🇺🇸US_512|1.5MB/s|A004-260618 [8e79dd9875
-  alterId: 0
-  cipher: auto
-  network: tcp
-  port: 1270
-  server: 185.116.172.17
-  skip-cert-verify: false
-  sub_tag: A004-260618
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  packet-encoding: xudp
-  servername: xmfhlpy.com
 - name: 🇺🇸US_542|1.2MB/s|A004-260618 [973515f4bc
   alterId: 0
   cipher: auto
@@ -1093,20 +1092,6 @@ proxies:
   sub_tag: F003-260618
   type: ss
   udp: true
-- name: 🇺🇸US_824|788KB/s|A004-260618 [db90da54ad
-  type: vless
-  server: 173.232.186.7
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  network: tcp
 - name: 🇺🇸US_834|1.2MB/s|A004-260618 [887990af07
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -1168,24 +1153,22 @@ proxy-groups:
   - ♻️ 自动选择
   - 🔯 故障转移
   - 'US美国(mibei77.com 米贝节点分享) #108'
+  - 'US美国(mibei77.com 米贝节点分享) #23'
   - 'US美国(mibei77.com 米贝节点分享) #87'
   - US美国(mibei77.com 米贝节点分享) (50)_2
   - '加拿大(yudou99.com 玉豆分享) #8'
   - 🇨🇦CA_14|1.1MB/s|A004-260618 [c001dc3cfab
-  - 🇨🇦CA_18|1.0MB/s|M003-260806 [087d6afd894
   - 🇨🇦CA_190|1.1MB/s|A004-260618 [1a8b0abbc8
   - 🇨🇦CA_221|1.2MB/s|M003-260806 [d86d7fbf26
-  - 🇨🇦CA_31|1.2MB/s|A004-260618 [7361f2e1ccb
-  - 🇨🇦CA_33|1.1MB/s|A004-260618 [9292c514773
   - 🇨🇦CA_34|1000KB/s|A004-260618 [c76cffa384
   - 🇨🇦CA_35|986KB/s|M003-260806 [68a9f090d6a
   - 🇨🇦CA_57|1.1MB/s|A004-260618 [288511ec0a9
-  - 🇨🇦CA_5|1.2MB/s|C002-260622 [b288713e49df
   - 🇨🇦CA_6|1.1MB/s|A004-260618 [3770023c3c83
-  - 🇺🇸US_1347|632KB/s|A004-260618 [6914da9ef
+  - 🇯🇵JP_34|636KB/s|C001-260618 [40a0c43ccb1
   - 🇺🇸US_1382|868KB/s|F003-260618 [18af0800d
   - 🇺🇸US_1398|1.2MB/s|F003-260618 [313f05303
   - 🇺🇸US_139|1.2MB/s|B004-260618 [2bef162c74
+  - 🇺🇸US_141|1.5MB/s|A004-260618 [5cff9b2d8f
   - 🇺🇸US_151|1.4MB/s|A004-260618 [cb4b99573f
   - 🇺🇸US_1546|1.2MB/s|A004-260618 [87fa9c1c7
   - 🇺🇸US_156|1.7MB/s|A004-260618 [a7e70d3806
@@ -1202,6 +1185,7 @@ proxy-groups:
   - 🇺🇸US_169|1.2MB/s|B007-260618 [0bfad75a32
   - 🇺🇸US_16|1.6MB/s|B007-260618 [f739e8a89bc
   - 🇺🇸US_1707|906KB/s|B007-260618 [6888e9886
+  - 🇺🇸US_1715|1.2MB/s|M003-260806 [7aba4a796
   - 🇺🇸US_1731|835KB/s|M003-260806 [08ccee055
   - 🇺🇸US_1752|4.0MB/s|A004-260618 [7954b57d1
   - 🇺🇸US_1762|1.5MB/s|C001-260618 [176cebd52
@@ -1212,10 +1196,12 @@ proxy-groups:
   - 🇺🇸US_1890|921KB/s|M003-260806 [bc996b4fe
   - 🇺🇸US_1908|1.8MB/s|A004-260618 [59538fa4c
   - 🇺🇸US_1921|1.7MB/s|C001-260618 [1cbcc44d5
+  - 🇺🇸US_1990|1.1MB/s|A004-260618 [9d78c4b33
   - 🇺🇸US_2010|1.1MB/s|B007-260618 [fb2b0461c
   - 🇺🇸US_2021|3.0MB/s|B007-260618 [071aeef47
   - 🇺🇸US_202|3.3MB/s|A004-260618 [d92318afee
   - 🇺🇸US_2031|2.2MB/s|M003-260806 [fc8bec5f8
+  - 🇺🇸US_2083|1.8MB/s|A004-260618 [649bcc662
   - 🇺🇸US_208|1.0MB/s|B007-260618 [ff0bd7ec16
   - 🇺🇸US_211|1.0MB/s|A004-260618 [0267784556
   - 🇺🇸US_2123|740KB/s|M003-260806 [9ad3f2e94
@@ -1224,14 +1210,15 @@ proxy-groups:
   - 🇺🇸US_250|1.6MB/s|B007-260618 [f8ae29aeb6
   - 🇺🇸US_251|3.8MB/s|M003-260806 [6364b2c615
   - 🇺🇸US_25|1.3MB/s|A004-260618 [bd1e79add0e
+  - 🇺🇸US_29|965KB/s|A004-260618 [521cf4839e9
   - 🇺🇸US_319|1011KB/s|M003-260806 [f6d8f9688
   - 🇺🇸US_331|1.0MB/s|A004-260618 [2d890ccc7d
+  - 🇺🇸US_332|1.6MB/s|B004-260618 [61033a6ddf
   - 🇺🇸US_349|1.0MB/s|A004-260618 [403671ce8b
   - 🇺🇸US_360|1008KB/s|A004-260618 [a884b9391
   - 🇺🇸US_363|1.0MB/s|A004-260618 [5ef11e48c1
   - 🇺🇸US_366|1016KB/s|A004-260618 [06df860a0
-  - 🇺🇸US_3|1.2MB/s|B004-260618 [ef19814cc39d
-  - 🇺🇸US_404|887KB/s|A004-260618 [ca93f89b2a
+  - 🇺🇸US_373|1.2MB/s|A004-260618 [d7882549f4
   - 🇺🇸US_418|859KB/s|A004-260618 [4d94338475
   - 🇺🇸US_423|1.2MB/s|M003-260806 [ecaaa0c4e1
   - 🇺🇸US_428|714KB/s|A004-260618 [20a051e589
@@ -1245,7 +1232,6 @@ proxy-groups:
   - 🇺🇸US_492|3.4MB/s|A001-260618 [2d7284b396
   - 🇺🇸US_494|1.0MB/s|A001-260618 [22c02fe8b2
   - 🇺🇸US_4|1.1MB/s|B006-260618 [dab5aaba0964
-  - 🇺🇸US_512|1.5MB/s|A004-260618 [8e79dd9875
   - 🇺🇸US_542|1.2MB/s|A004-260618 [973515f4bc
   - 🇺🇸US_546|1.2MB/s|A004-260618 [f307c9aa4c
   - 🇺🇸US_623|1.1MB/s|A004-260618 [5845bd00ef
@@ -1260,7 +1246,6 @@ proxy-groups:
   - 🇺🇸US_767|1.2MB/s|F003-260618 [ebdc348dc1
   - 🇺🇸US_808|1.2MB/s|A001-260618 [a84f4b4c24
   - 🇺🇸US_812|1.3MB/s|F003-260618 [db7ccb1768
-  - 🇺🇸US_824|788KB/s|A004-260618 [db90da54ad
   - 🇺🇸US_834|1.2MB/s|A004-260618 [887990af07
   - 🇺🇸US_875|1.3MB/s|A004-260618 [c3751f59b4
   - 🇺🇸US_920|1001KB/s|A004-260618 [aec8976ff
@@ -1276,24 +1261,22 @@ proxy-groups:
   lazy: false
   proxies: &id001
   - 'US美国(mibei77.com 米贝节点分享) #108'
+  - 'US美国(mibei77.com 米贝节点分享) #23'
   - 'US美国(mibei77.com 米贝节点分享) #87'
   - US美国(mibei77.com 米贝节点分享) (50)_2
   - '加拿大(yudou99.com 玉豆分享) #8'
   - 🇨🇦CA_14|1.1MB/s|A004-260618 [c001dc3cfab
-  - 🇨🇦CA_18|1.0MB/s|M003-260806 [087d6afd894
   - 🇨🇦CA_190|1.1MB/s|A004-260618 [1a8b0abbc8
   - 🇨🇦CA_221|1.2MB/s|M003-260806 [d86d7fbf26
-  - 🇨🇦CA_31|1.2MB/s|A004-260618 [7361f2e1ccb
-  - 🇨🇦CA_33|1.1MB/s|A004-260618 [9292c514773
   - 🇨🇦CA_34|1000KB/s|A004-260618 [c76cffa384
   - 🇨🇦CA_35|986KB/s|M003-260806 [68a9f090d6a
   - 🇨🇦CA_57|1.1MB/s|A004-260618 [288511ec0a9
-  - 🇨🇦CA_5|1.2MB/s|C002-260622 [b288713e49df
   - 🇨🇦CA_6|1.1MB/s|A004-260618 [3770023c3c83
-  - 🇺🇸US_1347|632KB/s|A004-260618 [6914da9ef
+  - 🇯🇵JP_34|636KB/s|C001-260618 [40a0c43ccb1
   - 🇺🇸US_1382|868KB/s|F003-260618 [18af0800d
   - 🇺🇸US_1398|1.2MB/s|F003-260618 [313f05303
   - 🇺🇸US_139|1.2MB/s|B004-260618 [2bef162c74
+  - 🇺🇸US_141|1.5MB/s|A004-260618 [5cff9b2d8f
   - 🇺🇸US_151|1.4MB/s|A004-260618 [cb4b99573f
   - 🇺🇸US_1546|1.2MB/s|A004-260618 [87fa9c1c7
   - 🇺🇸US_156|1.7MB/s|A004-260618 [a7e70d3806
@@ -1310,6 +1293,7 @@ proxy-groups:
   - 🇺🇸US_169|1.2MB/s|B007-260618 [0bfad75a32
   - 🇺🇸US_16|1.6MB/s|B007-260618 [f739e8a89bc
   - 🇺🇸US_1707|906KB/s|B007-260618 [6888e9886
+  - 🇺🇸US_1715|1.2MB/s|M003-260806 [7aba4a796
   - 🇺🇸US_1731|835KB/s|M003-260806 [08ccee055
   - 🇺🇸US_1752|4.0MB/s|A004-260618 [7954b57d1
   - 🇺🇸US_1762|1.5MB/s|C001-260618 [176cebd52
@@ -1320,10 +1304,12 @@ proxy-groups:
   - 🇺🇸US_1890|921KB/s|M003-260806 [bc996b4fe
   - 🇺🇸US_1908|1.8MB/s|A004-260618 [59538fa4c
   - 🇺🇸US_1921|1.7MB/s|C001-260618 [1cbcc44d5
+  - 🇺🇸US_1990|1.1MB/s|A004-260618 [9d78c4b33
   - 🇺🇸US_2010|1.1MB/s|B007-260618 [fb2b0461c
   - 🇺🇸US_2021|3.0MB/s|B007-260618 [071aeef47
   - 🇺🇸US_202|3.3MB/s|A004-260618 [d92318afee
   - 🇺🇸US_2031|2.2MB/s|M003-260806 [fc8bec5f8
+  - 🇺🇸US_2083|1.8MB/s|A004-260618 [649bcc662
   - 🇺🇸US_208|1.0MB/s|B007-260618 [ff0bd7ec16
   - 🇺🇸US_211|1.0MB/s|A004-260618 [0267784556
   - 🇺🇸US_2123|740KB/s|M003-260806 [9ad3f2e94
@@ -1332,14 +1318,15 @@ proxy-groups:
   - 🇺🇸US_250|1.6MB/s|B007-260618 [f8ae29aeb6
   - 🇺🇸US_251|3.8MB/s|M003-260806 [6364b2c615
   - 🇺🇸US_25|1.3MB/s|A004-260618 [bd1e79add0e
+  - 🇺🇸US_29|965KB/s|A004-260618 [521cf4839e9
   - 🇺🇸US_319|1011KB/s|M003-260806 [f6d8f9688
   - 🇺🇸US_331|1.0MB/s|A004-260618 [2d890ccc7d
+  - 🇺🇸US_332|1.6MB/s|B004-260618 [61033a6ddf
   - 🇺🇸US_349|1.0MB/s|A004-260618 [403671ce8b
   - 🇺🇸US_360|1008KB/s|A004-260618 [a884b9391
   - 🇺🇸US_363|1.0MB/s|A004-260618 [5ef11e48c1
   - 🇺🇸US_366|1016KB/s|A004-260618 [06df860a0
-  - 🇺🇸US_3|1.2MB/s|B004-260618 [ef19814cc39d
-  - 🇺🇸US_404|887KB/s|A004-260618 [ca93f89b2a
+  - 🇺🇸US_373|1.2MB/s|A004-260618 [d7882549f4
   - 🇺🇸US_418|859KB/s|A004-260618 [4d94338475
   - 🇺🇸US_423|1.2MB/s|M003-260806 [ecaaa0c4e1
   - 🇺🇸US_428|714KB/s|A004-260618 [20a051e589
@@ -1353,7 +1340,6 @@ proxy-groups:
   - 🇺🇸US_492|3.4MB/s|A001-260618 [2d7284b396
   - 🇺🇸US_494|1.0MB/s|A001-260618 [22c02fe8b2
   - 🇺🇸US_4|1.1MB/s|B006-260618 [dab5aaba0964
-  - 🇺🇸US_512|1.5MB/s|A004-260618 [8e79dd9875
   - 🇺🇸US_542|1.2MB/s|A004-260618 [973515f4bc
   - 🇺🇸US_546|1.2MB/s|A004-260618 [f307c9aa4c
   - 🇺🇸US_623|1.1MB/s|A004-260618 [5845bd00ef
@@ -1368,7 +1354,6 @@ proxy-groups:
   - 🇺🇸US_767|1.2MB/s|F003-260618 [ebdc348dc1
   - 🇺🇸US_808|1.2MB/s|A001-260618 [a84f4b4c24
   - 🇺🇸US_812|1.3MB/s|F003-260618 [db7ccb1768
-  - 🇺🇸US_824|788KB/s|A004-260618 [db90da54ad
   - 🇺🇸US_834|1.2MB/s|A004-260618 [887990af07
   - 🇺🇸US_875|1.3MB/s|A004-260618 [c3751f59b4
   - 🇺🇸US_920|1001KB/s|A004-260618 [aec8976ff
